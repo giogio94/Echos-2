@@ -1,0 +1,3166 @@
+ÉCHOS — CAHIER DES CHARGES MAÎTRE v1.2 — 23 décembre 2026
+
+INSTRUCTION À L’IA : lire la partie A avant toute création. Les décisions récentes priment. Les références PNG du dossier associé sont les seules nouvelles images retenues. Ne pas générer de nouvelles variantes si une correction est demandée.
+
+PARTIE A — MISE À JOUR
+
+01 — AUTORITÉ ET PÉRIMÈTRE
+Règle de priorité : Cette version 1.2, datée du 23 décembre 2026, réunit le cahier maître v1.0 du 26 novembre et le protocole graphique v1.1 du 22 décembre. Les nouvelles décisions ci-dessous prévalent sur les textes antérieurs en cas de conflit. Toutes les exigences de gameplay, progression, économie, monde, architecture technique, sauvegardes et optimisation non modifiées restent applicables. Les anciennes pages sont reproduites pour conserver les exigences et le contexte, et non comme un nouvel audit du code.
+Statut des éléments : EXIGENCE : décision à respecter. RÉFÉRENCE MAÎTRE : image choisie par le créateur. CONCEPT SÉLECTIONNÉ : design retenu pour travail, sans validation de toutes ses vues. À VALIDER : aucune décision définitive ou contrôle 3D disponible. Seul le créateur peut changer une décision validée.
+Images retenues : Une seule référence finale par design ou fonction. Les essais de lumière, anciens androïdes, corrections intermédiaires des pieds et planches rejetées sont exclus. Les quatre images artistiques historiques explicitement validées sont conservées dans le cahier maître hérité ; elles illustrent une direction et non des assets ou captures jouables. R01 à R10 identifient les nouvelles références retenues.
+État réel : Aucun nouveau modèle Blender, rig, matériau PBR, animation fonctionnelle ni import Unreal Engine n’a été vérifié dans cette phase de conception. Les dernières fiches des héros sont des propositions visuelles : elles ne sont pas annexées en tant que références validées. L’état UE 0.2 décrit dans la partie héritée reste un état historique, non un audit actualisé.
+
+02 — DIRECTION ARTISTIQUE ET MONDE OUVERT
+Forêt des Titans — R01 : Préserver les arbres gigantesques, troncs imposants et variés, la profondeur, les fleurs violettes, mousses, roches, champignons et le chemin qui attire naturellement le regard vers la prochaine zone. La forêt doit émerveiller, donner une sensation de petitesse et inviter à poursuivre, sans devenir un couloir fermé.
+Liberté de déplacement : Espacer les troncs et leurs racines pour permettre au joueur de quitter le chemin principal, explorer dans toutes les directions praticables et traverser les espaces entre arbres. Garder des passages naturels, des surfaces franchissables et des zones de combat. Ne pas bloquer chaque interstice par des racines, rochers ou végétation. Le chemin principal oriente sans imposer un trajet unique.
+Continuité spatiale : Pour une nouvelle vue du même biome, déplacer la caméra et/ou le joueur dans la même zone, sans réinventer la forêt, ses matériaux, son échelle ou son ambiance. Prévoir les vues hors du chemin, le regard vers le haut et la canopée monumentale. La continuité exacte des positions nécessite une scène 3D commune.
+Lumière et ombres : L’éclairage naturel doit être crédible : ombres profondes produites par l’occlusion de la canopée, contraste de zones sombres et lumineuses, rayons solaires cohérents avec leur source et les surfaces atteintes. Les rayons ne doivent pas paraître s’arrêter arbitrairement dans le vide ; les zones éclairées au sol correspondent à la lumière réellement reçue. Préserver la lumière de R01 ; les essais de relighting successifs ne constituent pas une nouvelle référence. Ne pas ajouter un portail pour créer un point d’intérêt non demandé.
+Qualité dans la profondeur : Premier plan, plan moyen et arrière-plan doivent rester riches, avec textures lisibles, couleurs vivantes au loin, reliefs distincts, contraste réparti et brume mesurée. La perspective atmosphérique reste naturelle. Éviter arbres artificiels, répétitions visibles, aspect plastique involontaire et dégradation brutale des détails lointains. Les panoramas hors forêt doivent offrir un niveau wallpaper premium sur toute l’image, sans supposer que les tests de styles A/B/C ont fixé une nouvelle direction définitive.
+
+03 — PERSONNAGES JOUABLES — IDENTITÉ VERROUILLÉE
+Univers et design : Le personnage principal est un androïde original, beau, simple, élégant et très futuriste, évoquant l’année 3777. Ce repère est une intention de design, pas une date narrative confirmée. Ne plus utiliser le robot Unreal bleu et blanc comme design du héros. Les deux variantes utilisent un langage visuel commun : coque ivoire nacrée, métal doré, lignes d’énergie lumineuses, visage synthétique sculpté, deux modules auriculaires circulaires et yeux lumineux.
+Héroïne — R02 : La version féminine préférée par le créateur remplace toutes les précédentes. Conserver visage, silhouette élancée, proportions, armure sculptée, répartition des dorures, articulations, mains, genoux, mollets lisses et chaussures intégrées. Aucun cimier, aucune aile, aucun accessoire ajouté. Ne pas revenir à l’ancienne version plus pâle ni réintroduire ses chaussures.
+Héros — R03 : Conserver la version masculine validée comme base de travail : visage masculin, épaules larges, poitrine et bras athlétiques, taille moins fine, jambes proportionnées, armure ivoire et or, tête lisse sans crête et dos sans ailes. Chaussures plates intégrées, sans talons hauts. Ne pas transposer les proportions ou chaussures féminines.
+Anatomie et matériaux : Deux bras, deux jambes, deux yeux et deux modules auriculaires ; cinq doigts articulés par main comme cible anatomique à contrôler. Préserver les plaques, leur emplacement, leur épaisseur et la continuité des jointures. Les chaussures sont fermées : ne pas inventer de doigts de pied visibles. Les dimensions exactes, le dos non visible, la géométrie interne et les valeurs PBR restent à définir et valider. Les hauteurs 1,78 m et 1,90 m des planches précédentes ne sont pas des mesures validées.
+Équipement et pouvoirs : Aucune arme, rune, cape, effet énergétique ou capacité supplémentaire sans instruction explicite. Les poses et effets de pouvoir déjà illustrés ne valent pas validation de gameplay. La possibilité de choisir la version masculine ou féminine, les noms propres et les modalités de personnalisation restent à préciser si nécessaire ; ne pas inventer de lore.
+
+04 — CHAUSSURES DE L’HÉROÏNE — CONTRÔLE SPÉCIFIQUE
+Référence de forme R04 ; intégration R02 : Le pied du premier plan a servi de modèle pour la paire. Respecter la longueur validée des pointes, la courbe progressive de la voûte plantaire, la finesse des talons aiguilles métalliques dorés, le contour de semelle et la coque ivoire continue. Le pied arrière peut passer derrière le talon avant en perspective : ne pas le raccourcir pour éviter un chevauchement naturel.
+Géométrie : Même modèle de chaussure gauche/droite en miroir anatomique, même longueur réelle et même largeur, même hauteur de talon et même cambrure. Une différence apparente ne peut provenir que de la perspective et de l’orientation des pieds. Comparer les proportions à échelle normalisée et non la longueur brute à l’écran. Ne pas modifier les longueurs finales validées.
+Finitions : Liseré doré fin, régulier et continu du col de chaussure jusqu’à sa terminaison ; pas de bosse, de surépaisseur ni de forme triangulaire parasite. Surface ivoire homogène, sans ligne de séparation inutile ni trait parasite sur le mollet arrière. Conserver les dorures de semelle et les talons distinctement. Raccord cheville/pied propre, sans couture ajoutée.
+Déformation interdite : Le talon est rigide et ne se plie jamais dans la marche, la course, le saut, l’esquive, l’attaque ou la réception. Les articulations prévues, et non le talon ou la coque rigide, absorbent le mouvement. Les contacts au sol, ombres et reflets doivent suivre la pose ; aucun pied flottant ou pénétration du sol.
+Contrôle avant livraison : Comparer un gros plan des deux chaussures au concept R02 et à R04. Contrôler les profils, les silhouettes, la longueur pointe-talon, les sections et les épaisseurs. Si les vues ne correspondent pas, les corriger avant de les utiliser pour la modélisation. La simple ressemblance n’est pas suffisante.
+
+05 — FICHES TECHNIQUES DES DEUX HÉROS
+Gabarit commun : Produire une fiche féminine et une masculine avec strictement le même gabarit, inspiré de la dernière série des héros : fond graphite, filets dorés, texte français, titre ÉCHOS / PERSONNAGE PRINCIPAL, identité et concept maître en haut à gauche, vues 360° en haut à droite, expressions sous les vues, détails en bande centrale, poses dynamiques en dessous, proportions, décomposition et finitions en bas. Ne pas changer l’ordre ni les proportions des blocs à chaque correction. Le gabarit héros est à finaliser sans reprendre les incohérences des anciennes planches.
+Dix blocs fixes : 01 Identité et concept artistique ; 02 Palette ; 03 Matériaux ; 04 Vues orthographiques (face, profil gauche, dos, profil droit, trois-quarts arrière) ; 05 Visages et expressions ; 06 Détails et gros plans ; 07 Poses dynamiques/action ; 08 Références de proportions ; 09 Décomposition de l’armure ; 10 Références couleurs et finitions. Ajouter le trois-quarts avant en fichier distinct, sans déplacer les blocs. Les expressions gardent le même visage (neutre, détermination, analyse, surprise, inquiétude, concentration, sérénité : états de référence, pas de gameplay imposé).
+Fichiers individuels obligatoires : 01 concept exact ; 02 face ; 03 dos ; 04 profil gauche ; 05 profil droit ; 06 trois-quarts avant et complément arrière ; 07 tête, yeux, modules, visage ; 08 mains, paumes, articulations et chaussures ; 09 matériaux, détails des plaques et jonctions. Ajouter une fiche d’échelle, décomposition de l’armure, palette et animations séparées. Fond neutre, même hauteur caméra, échelle, pose neutre et lumière pour les vues techniques. Les planches réutilisent ces fichiers, elles ne les remplacent pas.
+Production et contrôle : Ne pas recréer l’armure ni le visage à chaque angle. Utiliser un modèle 3D maître pour les projections définitives, avec géométrie, matériaux, rig et plaques cohérents. Sans ce modèle, marquer les vues comme conceptuelles et les zones cachées comme à valider. Aucune valeur de taille, topologie, UV ou carte de texture prétendument vérifiée si elle ne l’est pas.
+
+06 — ANIMATIONS ET COMPORTEMENT DES HÉROS
+Séquences obligatoires : Préparer des références lisibles et distinctes : attente/vigilance, démarrage, marche, course, arrêt, changement de direction, rotation gauche/droite, saut, phase aérienne, réception, attaque, esquive, réaction aux dégâts, récupération et chute/mort si pertinent. Cycles de marche/course avec phases d’appui, transfert de poids, passage, poussée et boucle. Produire les séquences détaillées séparément de la planche synthétique.
+Esquive — décision explicite : Le personnage esquive debout par un déplacement latéral rapide. Garder le buste relativement droit, les jambes et bras en équilibre, sans posture accroupie de singe, sans appui d’une main au sol, sans roulade ni contorsion. Montrer les phases préparation, impulsion latérale, déplacement, freinage, retour à la posture. Même exigence pour les deux versions. L’ancienne glissade du dash dans le cahier initial ne doit pas être confondue avec cette esquive ; si elle désigne la même action, la décision récente prévaut. Ne pas supprimer un autre mécanisme de déplacement sans autorisation.
+Réception et combat : La réception peut impliquer une flexion des genoux et des hanches, mais aucun talon plié ni coque rigide déformée. Les gestes doivent être crédibles et permettre le maintien de l’équilibre ; pas d’effet ou d’arme ajouté sans demande. Adapter la course et les mouvements à l’anatomie réelle des deux personnages. Les poses ne constituent pas des animations riggées ou testées.
+Intégration Blender / UE : Créer le rig et les contraintes mécaniques, vérifier les déformations sur les plaques rigides et les parties mobiles, les appuis et collisions, la cohérence des silhouettes et les transitions. Tester dans le moteur avant d’annoncer une fonctionnalité achevée. Garder les exigences de performance, contrôles et accessibilité du cahier maître.
+
+07 — BESTIAIRE DE LA FORÊT DES TITANS
+Identité de la famille : Les trois concepts originaux constituent la barre de qualité minimale : bois ancien crédible, fibres, écorces, racines, mousses, feuillage, sève lumineuse et silhouette impressionnante. Les nouveaux ennemis doivent appartenir au même biome sans être des copies ou simples changements de taille. Diversifier morphologie, masse, comportement et rôle sans inventer de capacités confirmées.
+R05 — Guerrier racinaire : Humanoïde végétal élancé et athlétique, couronne de branches dressées, plaques d’écorce, lianes, sève verte et mains griffues. Préserver l’image sélectionnée.
+R06 — Traqueur sylvestre : Créature agile, posture de prédateur, longues branches effilées orientées vers l’arrière, yeux ambrés et corps de racines. Conserver son identité propre.
+R07 — Colosse de sève : Créature massive, larges épaules et plaques épaisses, racines puissantes et veines de sève lumineuse. Conserver son poids visuel et ses détails de végétation.
+R08 — Prédateur sylvain : Concept distinct retenu à partir de la quatrième image envoyée. Silhouette agile, griffes et feuillage. La planche source n’est pas une preuve de topologie, de cartes PBR ou de LOD ; seules les formes visibles font référence.
+R09 — Brise-Écorce : Quadrupède massif choisi parmi les nouveaux concepts. Même tête, ramure, plaques, pattes, mousse et éléments visibles que le concept maître. Les dimensions proposées dans son dossier (6,20 m de longueur, 3,80 m au garrot, 4,50 m avec branches), quatre griffes par patte et capacités envisagées restent à confirmer, non des valeurs verrouillées.
+Oracle des Lianes : Conserver sa règle de cinq doigts par main, quatre orteils par pied, deux yeux ambrés, sève verte, écorce ancienne, silhouette élancée et aucun accessoire. La planche choisie R10 verrouille sa structure de présentation ; les tailles différentes figurant dans des essais ne sont pas validées. Les autres nouveaux concepts non explicitement sélectionnés restent hors de la bibliothèque officielle.
+
+08 — MÉTHODE DE PRODUCTION ET CONTRÔLE QUALITÉ
+Un seul maître, une seule version active : Avant chaque tâche, identifier le fichier de référence et la zone autorisée. Isoler les variantes avant validation ; une fois le design choisi, abandonner les variantes rejetées. Conserver les originaux et n’utiliser que le dernier état validé. Ne pas demander de répéter les consignes déjà données.
+Retouche locale obligatoire : Pour une correction précise, privilégier masque local, retouche mesurée ou édition de géométrie du modèle plutôt qu’une régénération intégrale. Verrouiller le reste de l’image, y compris cadrage, décor, visage et matériaux. Comparer avant/après, vérifier que seules les zones autorisées ont changé et que les reflets/ombres correspondants sont cohérents. Si une méthode échoue, changer de technique plutôt que multiplier les variations presque identiques. Ne pas garantir une correspondance pixel parfaite si elle n’a pas été vérifiée.
+Qualité constante : Contrôler la qualité de la tête aux pieds et sur tous les plans, sans baisse de détail dans les petites cases. Le rendu vise AAA, avec matériaux photoréalistes, éclairage crédible et contours propres. La 4K est une exigence de livraison : 3840 × 2160 en 16:9, 2160 × 3840 en 9:16, 3840 × 2560 en 3:2, autres ratios côté long ≥ 3840. 8K souhaitée lorsque pertinente. PNG sans perte, ratio conservé, mention claire de la résolution native et de tout agrandissement. Ne pas utiliser un upscale pour masquer un mauvais concept.
+Vérifications bloquantes : Contrôler anatomie, nombre de membres et doigts/orteils, proportions à 360°, asymétries, continuité des matériaux et plaques, chaussures et talons, mouvements, lisibilité des textes, conformité de la mise en page et présence de tous les fichiers. Vérifier les détails à fort grossissement. Rejeter une vue incohérente ou la signaler comme brouillon à corriger, jamais définitive.
+Livraison et transparence : Livrer le concept maître, neuf références individuelles minimum, fiche principale, fiche complémentaire, séquences déplacement/combat, fiche anatomique, rapport de contrôle, et fichiers 3D/rig/PBR seulement s’ils ont réellement été produits. Indiquer les éléments manquants, résolutions, retouches, zones non validées et limitations. Aucune promesse de travail différé, aucune fausse preuve de contrôle. L’objectif est de réussir proprement avec le minimum d’itérations, pas d’accumuler des images.
+
+BIBLIOTHÈQUE DES RÉFÉRENCES
+R01_Foret_des_Titans.png : Forêt des Titans — référence maître du biome. Ambiance et composition validées ; l’ancien robot sert uniquement de repère d’échelle. Source 1672 × 941 px.
+R02_Heroine.png : Personnage principal — version féminine. Référence maître explicitement préférée et reconfirmée. Le design complet prévaut sur toutes les versions précédentes. Source 1024 × 1536 px.
+R03_Heros.png : Personnage principal — version masculine. Concept choisi par le créateur pour la production de sa fiche. Chaussures plates, silhouette et armure à conserver. Source 1122 × 1402 px.
+R04_Talons.png : Chaussures de l’héroïne — référence de forme. Référence de construction sélectionnée ; la longueur et le placement final du pied arrière sont ceux de R02, qui prévaut en cas de différence. Source 1448 × 1086 px.
+R05_Guerrier_racinaire.png : Guerrier racinaire. Concept original retenu ; qualité artistique minimale pour les ennemis. Source 1086 × 1448 px.
+R06_Traqueur_sylvestre.png : Traqueur sylvestre. Concept original retenu ; posture agile, silhouette et branches caractéristiques. Source 1086 × 1448 px.
+R07_Colosse_de_seve.png : Colosse de sève. Concept original retenu ; masse, plaques d’écorce et sève lumineuse caractéristiques. Source 1086 × 1448 px.
+R08_Predateur_sylvain.png : Prédateur sylvain — concept sélectionné. Seule la vue artistique de face est extraite de la référence envoyée. Les autres vues et les indications de maillage de la planche ne sont pas certifiées. Source 400 × 510 px.
+R09_Brise_Ecorce.png : Brise-Écorce. Concept sélectionné par le créateur. Le dossier technique reste à vérifier ; tailles et pouvoirs proposés non verrouillés. Source 453 × 539 px.
+R10_Gabarit_ennemis.png : structure officielle, sans transfert automatique de l’anatomie de l’Oracle.
+R11 : quatre références artistiques historiques validées, voir cahier maître.
+
+
+PARTIE B — CAHIER MAÎTRE v1.0 (TEXTE HÉRITÉ ; DÉCISIONS RÉCENTES PRIORITAIRES)
+C O N C E P T I O N • G A M E P L AY • D I R E C T I O N A R T I S T I Q U E • T E C H N I Q U E
+
+
+
+
+ÉCHOS
+Cahier des charges maître
+Un monde infini, monumental et contemplatif.
+Un système de progression connecté, extensible et optimisé.
+
+
+
+
+Référence artistique validée par le créateur — ce n’est pas une capture du jeu.
+
+
+
+
+Version documentaire 1.0 — 26 novembre 2026
+Projet natif Unreal Engine 5.8.4 · État UE 0.2
+Document de reprise autonome, incluant les 48 sections du cahier initial.
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+
+ Sommaire
+ 0. Mode d'emploi, autorité et statut des informations ....................................................................................................... 3
+
+ 1. Vision et périmètre du jeu — EXIGENCE .......................................................................................................................... 3
+
+ 2. Monde, profondeur et exploration — EXIGENCE ........................................................................................................... 4
+
+ 3. Introduction : le parcours obligatoire avant la liberté — EXIGENCE .......................................................................... 4
+
+ 4. Système de statistiques et progression incrémentale — EXIGENCE.......................................................................... 5
+
+ 5. Statistiques extrêmes et optimisation de leur effet — EXIGENCE ............................................................................. 6
+
+ 6. Loot, raretés et équipement — EXIGENCE....................................................................................................................... 6
+
+ 7. Refuge, bâtiments, économie et marchands — EXIGENCE .......................................................................................... 7
+
+ 8. Portails et voyage rapide — EXIGENCE ............................................................................................................................ 7
+
+ 9. Contrôles, confort, combat et interfaces — EXIGENCE ................................................................................................ 8
+
+ 10. Direction artistique officielle — EXIGENCE ................................................................................................................... 8
+
+ 11. Familles de biomes — PROPOSITION ARTISTIQUE ACCEPTÉE COMME BASE ...............................................11
+
+ 12. Personnage, animations, VFX et audio — EXIGENCE ...............................................................................................12
+
+ 13. Architecture technique et optimisation permanente — EXIGENCE ......................................................................13
+
+ 14. Historique du projet et décisions remplacées .............................................................................................................14
+
+ 15. État réel du code Unreal UE 0.2 — audit de l'archive livrée .....................................................................................15
+
+ 16. PC de référence, mesures et problèmes actuels .........................................................................................................18
+
+ 17. Installation, incidents et procédure de reprise ............................................................................................................20
+
+ 18. Plan de développement et critères d'acceptation ......................................................................................................20
+
+ 19. Décisions ouvertes (ne pas inventer une validation) .................................................................................................22
+
+ 20. Consignes de transmission à une autre IA ...................................................................................................................22
+
+ Annexe A — Cahier initial (48 sections) ...............................................................................................................................24
+
+
+
+
+V1.0 • 26.11.2026                                                                                                                                            Page 2 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+ Version documentaire 1.0 · 26 novembre 2026 · Projet Unreal Engine UE 0.2 — L’Éveil des Aurores / Val des
+ Aurores
+
+ Document autonome de transmission à une IA, un développeur ou un artiste. Langue de travail : français. Le
+ jeu doit être intégralement disponible en français et en anglais. Ce document ne désigne pas une version finie
+ du jeu.
+
+
+ 0. Mode d’emploi, autorité et statut des informations
+   • EXIGENCE : décision du créateur, ou règle du cahier initial non remplacée. À respecter.
+   • PROPOSITION : solution, dimension, formule ou nom proposé pendant les échanges ; utilisable pour
+     prototyper, mais ajustable et non définitivement validé sauf précision.
+   • ÉTAT UE 0.2 : ce que la dernière archive source contient ou ce que le créateur a effectivement constaté sur
+     son PC. Présence dans le code ≠ fonctionnalité complètement testée.
+   • À FAIRE / À VALIDER : fonctionnalité incomplète, inconnue, ou test nécessaire. Ne jamais la présenter
+     comme achevée.
+
+ Ordre de priorité : décisions les plus récentes du créateur > exigences initiales toujours compatibles >
+ propositions de conception > choix provisoires du code. Le cahier initial complet (48 sections) est reproduit
+ sans modification en annexe A ; si une phrase est incompatible avec une décision récente, appliquer la
+ décision récente. Le créateur a autorisé l’IA à prendre des décisions nécessaires au fonctionnement et à
+ l’équilibrage d’un prototype sur au moins 100 h, mais pas à supprimer une mécanique fondamentale ou à faire
+ passer une hypothèse pour une validation définitive. Les formules et prix restent ajustables. En cas de doute,
+ présenter les hypothèses et les alternatives, demander une décision si elle change substantiellement le jeu.
+
+ Résumé pour reprise immédiate : jeu 3D natif Unreal Engine 5.8.4 (version indiquée par le créateur ; cible de
+ build Unreal5_8), solo PvE local, troisième personne, monde pseudo-infini, progression incrémentale par
+ utilisation ET vol réciproque de statistiques, boss et biomes introduisant de nouvelles règles, loot et base
+ évolutive. Graphismes fantasy semi-réalistes très ambitieux, panoramas et sentiment de petitesse. Pas de
+ retour au navigateur, pas de copie de Risk of Rain 2 ou de Project Titan. Optimisation obligatoire à chaque
+ mise à jour, qualité maximale non limitée par le PC actuel. Dernière build : UE 0.2 compilée et lancée par le
+ créateur ; matériaux blancs/bleus, reliefs trop lisses/abrupts, personnage rudimentaire. Prochaine priorité : UE
+ 0.2.1, corriger et améliorer la scène réellement affichée avant d’étendre le contenu.
+
+
+ 1. Vision et périmètre du jeu — EXIGENCE
+ ÉCHOS combine jeu incrémental, roguelike, survie et RPG d’action en 3D. Le jeu est solo, PvE, local et hors
+ ligne : pas de multijoueur obligatoire, pas de serveur nécessaire, pas de PvP. La caméra est à la troisième
+ personne derrière le personnage, avec visée à la souris. La vue du dessus du cahier initial est remplacée
+ définitivement. Le jeu doit proposer une progression cohérente pendant au moins 100 heures, puis rester
+ extensible sans niveau final ni fin définitive imposée. Cent heures est un objectif à tester, pas une durée déjà
+ démontrée.
+
+ La difficulté augmente à mesure que l’on explore profondément : puissance numérique ET complexité
+ qualitative. Le plaisir provient de l’exploration, de la découverte de mécaniques inconnues, du combat, des
+ améliorations de personnage et du refuge, mais aussi de l’émerveillement devant le monde. Pas de
+ progression réduite à une course aux PV et aux dégâts. La mort comporte un véritable risque, sans annuler la
+ totalité de la progression.
+
+
+
+
+V1.0 • 26.11.2026                                                                                         Page 3 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+ Boucle : refuge → préparation → départ → exploration → utilisation des statistiques → combats →
+ acquisition de statistiques et loot → choix de niveau → découverte de biomes et ennemis → boss/statistiques
+ exclusives → retour et développement du refuge → nouvelle expédition. Les systèmes doivent se nourrir les
+ uns les autres. L’économie, les récompenses et l’équipement doivent avoir un intérêt durable, sans rendre les
+ premières heures excessivement généreuses.
+
+
+ 2. Monde, profondeur et exploration — EXIGENCE
+   • Monde sans bord de progression prédéfini, généré et chargé progressivement par secteurs (chunks).
+     « Infini » signifie pseudo-infini extensible dans les limites techniques, pas une quantité infinie de données
+     simultanément en mémoire.
+   • Chaque biome a ses caractéristiques visuelles, son environnement sonore, ses ennemis, sa difficulté, son
+     loot, éventuellement des statistiques nouvelles et son boss. La profondeur peut être une mesure de
+     progression géographique ; la formule et la géométrie exactes restent ouvertes.
+   • Découvrir de nouvelles zones introduit de nouvelles règles et de nouveaux dangers, pas seulement un
+     multiplicateur de PV. Exemple : forêt classique sans Ronce ; forêt ancienne avec Ronce (renvoi d’une partie
+     des dégâts), puis boss doté d’une variante ancestrale exclusive. Ce principe doit survivre à tout
+     changement de nom ou de style des biomes.
+   • Monde déterministe/reproductible proposé : conserver l’identité des lieux, l’état de découverte, les portails
+     et les conséquences persistantes de l’exploration, même après déchargement ou rechargement. Ne pas
+     stocker tout le monde en mémoire ; conserver les graines et modifications utiles. Les détails de persistance
+     restent à concevoir.
+   • Coffres et marchands cachés, secrets, chemins secondaires, ruines, points hauts et repères visuels doivent
+     encourager l’exploration libre. Le paysage doit donner envie d’aller voir ce qui se trouve derrière l’horizon.
+   • Pas de dépendance à une carte préfabriquée comme Project Titan. Level design original, avec la qualité de
+     composition des meilleurs mondes ouverts comme Genshin Impact comme référence de conception, non
+     comme style graphique à copier.
+
+
+ 3. Introduction : le parcours obligatoire avant la liberté — EXIGENCE
+
+ 01 — Le réveil au refuge
+ Une clairière paisible, sécurisée et assez vaste pour construire progressivement tous les bâtiments de la base.
+ Le joueur commence avec de l’espace disponible, pas avec tous les bâtiments déjà construits. Prévoir une
+ place centrale pour le portail, des accès et de la place pour de futurs systèmes. Les bâtiments doivent
+ apparaître physiquement à l’achat et évoluer avec la progression. La zone est protégée des ennemis. Le refuge
+ doit être un lieu agréable où revenir, pas un menu abstrait uniquement.
+
+
+ 02 — La traversée
+ Après le refuge, un chemin semi-ouvert conduit entre des arbres immenses, racines et reliefs. Assez d’espace
+ pour se battre contre les premiers ennemis et explorer brièvement, mais impossible de se perdre au point de
+ rater la révélation. Les reliefs, la lumière, les arbres et la composition guident naturellement, de préférence
+ sans murs invisibles. Faire découvrir les premiers combats, l’acquisition de statistiques, le loot et la
+ progression. L’itinéraire doit nécessairement mener au point 03 ; tester activement les contournements et
+ sorties anticipées. L’open world libre ne commence qu’après cette traversée et la révélation.
+
+
+
+
+V1.0 • 26.11.2026                                                                                           Page 4 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+ 03 — La révélation
+ À la sortie de la forêt, un belvédère dévoile soudain une vallée spectaculaire, des falaises, des cascades, des
+ ruines et plusieurs plans de montagnes à l’horizon. Contraste entre forêt fermée et panorama lumineux,
+ première expérience d’émerveillement. Zone sans ennemis pour pouvoir s’arrêter et contempler. L’horizon doit
+ paraître immense et inviter à l’exploration. Ne pas interrompre systématiquement la contemplation avec des
+ combats ou des éléments d’interface envahissants.
+
+
+ 04 — La liberté
+ Après la révélation, exploration sans itinéraire obligatoire : choisir sa direction, visiter des lieux remarquables,
+ combattre, chercher des coffres, des marchands et des boss ou admirer le monde. L’introduction n’est à
+ parcourir qu’une fois ; les portails permettent ensuite de retourner au refuge sans répéter le chemin. Prévoir la
+ mémorisation de la révélation dans les sauvegardes.
+
+ État UE 0.2 : clairière de 110 m de diamètre, six parcelles de 13 × 13 m, chemin annoncé de 12 à 24 m, arbres
+ d’introduction d’environ 32 à 57 m, belvédère à environ 245 m du départ. Ces dimensions sont des valeurs de
+ prototype, non des limites finales. Le créateur a atteint l’affichage « Le Val des Aurores — le monde est à
+ vous », mais le guidage obligatoire et l’absence de contournement n’ont pas été validés. Les bâtiments restent
+ des parcelles sans construction fonctionnelle.
+
+
+ 4. Système de statistiques et progression incrémentale — EXIGENCE
+ Les statistiques sont le cœur du jeu. Elles ne sont pas toutes disponibles au départ ; la découverte doit être
+ progressive. Statistiques classiques : PV, dégâts, défense/armure, vitesse, cadence, endurance, régénération,
+ chance, etc. Les statistiques spécifiques des ennemis et biomes introduisent de nouvelles mécaniques. Les
+ boss peuvent introduire une statistique exclusive, inaccessible aux ennemis ordinaires du même biome. Le
+ système est extensible en données, sans nombre maximal définitif de statistiques ou de boss.
+
+ Action → utilisation effective d’une statistique → progression infime de cette statistique. Tirer fait
+ progresser la cadence ; courir entraîne le déplacement et éventuellement l’endurance ; bénéficier de soins de
+ régénération fait progresser la régénération. Le gain par action doit rester faible mais significatif sur le long
+ terme. Ne pas remplacer ce système par l’XP seule. Éviter les abus de calcul ou de répétitions artificielles ; les
+ conditions précises d’entraînement sont à équilibrer.
+
+ Séparer les valeurs de base, les statistiques acquises exposées aux pertes, les gains d’entraînement, les bonus
+ protégés/permanents, les bonus temporaires et les bonus d’équipement. La définition exacte de ce qui est
+ vulnérable doit être explicitée et validée. Une statistique débloquée par une victoire doit être utilisable
+ réellement et pas seulement affichée dans un menu.
+
+
+ Combat, vol et mort
+   • À la mort d’un ennemi, le joueur lui vole définitivement une partie de ses statistiques. L’ennemi doit avoir
+     ses propres valeurs cohérentes, pas seulement attribuer un gain arbitraire identique à chaque victoire. Le
+     vol peut débloquer une nouvelle statistique. Les boss ont une source exclusive de progression.
+   • Si l’ennemi tue le joueur, il peut lui voler une partie de ses statistiques. La mort fait perdre des statistiques
+     vulnérables et les bonus temporaires. Le caractère protégé des bonus permanents doit être préservé selon
+     les règles fixées. La formule exacte et la persistance de l’ennemi enrichi restent à définir ; aucun
+     pourcentage final validé.
+   • Argent et statistiques volées crédités immédiatement à la victoire, sans ramassage. XP également
+     automatique selon les prototypes. La monnaie rare est créditée directement dans les prototypes ; sa source
+     et son taux définitifs restent à définir. Les équipements physiques, eux, sont ramassés manuellement.
+
+
+
+V1.0 • 26.11.2026                                                                                             Page 5 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+   • La difficulté, les récompenses et la perte doivent rester cohérentes pendant au moins 100 h et au-delà.
+     Vérifier que le risque est significatif mais qu’une mort ne rend pas la progression irréalisable.
+
+
+ Niveaux et arbre infini
+ Chaque niveau déclenche deux systèmes distincts à conserver : (1) trois choix de récompense, de raretés
+ variées, avec bonus permanents ou temporaires ; choisir une récompense ; (2) cinq statistiques aléatoires de
+ l’arbre infini, un seul choix conservé définitivement. Cet ordre en deux étapes est la résolution utilisée dans les
+ prototypes ; le cahier initial décrivait séparément les deux mécanismes. Ne pas fusionner en un seul écran ni
+ supprimer l’un des deux sans décision du créateur. Les temporaires disparaissent à la mort. L’arbre doit
+ continuer indéfiniment, s’enrichir avec les découvertes, sans limite de branches pratique faible. Le
+ fonctionnement exact de ses nœuds, pondérations et éventuels prérequis est ouvert.
+
+
+ 5. Statistiques extrêmes et optimisation de leur effet — EXIGENCE
+ Le joueur doit pouvoir accumuler des valeurs énormes, par exemple 1 000 000 attaques/seconde ou 1 000
+ 000 en vitesse de déplacement. Les limites de calcul et de contrôle ne doivent pas être confondues avec une
+ limite de progression. Prévoir une limitation volontaire par statistique, réglable par le joueur, et des bornes
+ techniques sûres. Convertir l’excédent pour préserver autant que possible l’efficacité globale, au lieu d’effacer
+ la puissance acquise.
+
+ Exemple fondateur : 10 attaques/s × 1 dégât = 10 DPS. Si la cadence physique est limitée à 1 attaque/s, le
+ dégât par attaque passe à 10, donc 10 DPS. Généralisation : DPS théorique = dégâts × cadence × nombre de
+ projectiles (dans le modèle de base). Dégâts par événement simulé = DPS théorique / fréquence physique, si
+ l’on regroupe aussi les projectiles. Ne jamais générer un million d’acteurs ou de traces par seconde. Attention
+ aux critiques, effets sur impact, drain, poison, zone, précision, multi-cibles, sur-dégâts : conserver l’efficacité
+ de ces effets autant que possible, pas seulement le DPS brut. Documenter les approximations et les cas où
+ une équivalence exacte est impossible.
+
+ Autres limitations : vitesse de déplacement contrôlable, régénération agrégée en soins par intervalle,
+ projectiles regroupés, effets périodiques et autres interactions coûteuses. La conversion de vitesse en un
+ bénéfice équivalent n’est pas définitivement définie. Ne pas prétendre qu’une simple limite qui supprime
+ l’excédent répond à l’exigence.
+
+ Implémentation recommandée (à valider) : calculs numériques robustes, unités claires, éviter NaN/infini,
+ progression à très grandes valeurs, échelle ou notation scientifique, limites physiques indépendantes des
+ statistiques stockées, agrégation des effets, tests de stress et tests de sauvegarde. Pas de plafond de
+ progression arbitrairement bas.
+
+
+ 6. Loot, raretés et équipement — EXIGENCE
+ Sources : ennemis, coffres, marchands, marchands cachés, progression et boss. La Chance influence la
+ distribution du loot. Les raretés fortes sont exceptionnelles au début ; les récompenses plus rares et
+ meilleures arrivent progressivement. Les six raretés des prototypes (commun, peu commun, rare, épique,
+ légendaire, mythique ; noms à confirmer) ne constituent pas une liste définitivement fermée. Le système doit
+ équilibrer profondeur, chance, source et puissance ; ni le loot ni les trois choix de niveau ne doivent donner
+ trop rapidement des raretés élevées. Tester plusieurs durées d’exploration et de chance.
+
+   • Coffres nettement plus rares et mieux cachés que dans les premières versions ; récompense sensiblement
+     meilleure en contrepartie. Ne pas saturer le terrain de coffres visibles.
+   • Les équipements ont des statistiques cohérentes avec leur nature : arme liée au combat, bottes à mobilité,
+     gants et casques/armures aux usages appropriés ; exemples, pas interdiction de propriétés originales
+
+
+V1.0 • 26.11.2026                                                                                            Page 6 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+     justifiées. Prévoir de véritables catégories et emplacements : arme, casque, armure, gants, bottes, relique.
+     Familles extensibles ; les bonus doivent réellement s’appliquer.
+   • Les équipements tombent au sol et ne sont pas récupérés automatiquement. Le joueur doit s’approcher et
+     les ramasser explicitement (E dans les prototypes). Indiquer la rareté par couleur et un symbole/effet
+     lumineux identifiable ; afficher le nom et la nature de l’objet à proximité. L’argent, l’XP et les statistiques
+     volées ne nécessitent aucun ramassage.
+   • Inventaire visuel avec vrais emplacements d’équipement, grille/sac, comparaison et informations détaillées
+     sur objet sélectionné, tri et rareté. Pas de simples symboles génériques. Les icônes doivent montrer de
+     vraies armes, bottes, casques, gants, armures, reliques : illustrations originales détaillées de niveau
+     artistique élevé, matériaux, silhouettes et lumière cohérents. Les variations doivent rester lisibles à petite
+     taille.
+   • Jeter un objet : glisser-déposer en dehors de la fenêtre OU sélectionner l’objet et cliquer sur « Jeter au
+     sol ». L’objet réapparaît dans le monde, peut être récupéré, n’est pas détruit ni recyclé. S’il est équipé,
+     déséquiper proprement et recalculer les stats. Éviter duplication et perte si sac plein ; politique de
+     persistance/despawn à définir.
+   • Inventaire sans capacité maximale définitive : capacité initiale puis agrandissements achetables avec la
+     monnaie classique. Les objets sont mélangés au départ ; onglets de rareté achetables au fil de la
+     progression, les onglets de rareté élevée coûtant davantage. Ne pas donner tous les onglets gratuitement
+     au lancement.
+
+
+ 7. Refuge, bâtiments, économie et marchands — EXIGENCE
+ La base est un centre permanent de préparation et de progression. Les bâtiments ne sont pas tous disponibles
+ dès le départ : les débloquer/acheter avec la monnaie de base puis les améliorer. La construction doit être
+ visible dans la clairière réservée. Les systèmes possibles comprennent un bâtiment de statistiques, une
+ armurerie, un bâtiment d’armes, un marchand, un recycleur et un bâtiment spécial de monnaie rare, ainsi que
+ des extensions futures. Les rôles précis et prix sont à concevoir. La liste et le nombre de parcelles peuvent
+ évoluer ; six parcelles existent dans UE 0.2 mais ne sont pas un plafond.
+
+ Monnaie classique (or dans les prototypes) : achats, capacité d’inventaire, onglets, bâtiments, améliorations,
+ marchands. Monnaie extrêmement rare (essence dans les prototypes) : systèmes exceptionnels et bâtiment
+ spécial ; ne pas banaliser son obtention. Sources, taux et usages exacts à équilibrer. Éviter une inflation qui
+ rendrait inutiles les premières monnaies et systèmes. Les marchands de base changent périodiquement leur
+ stock ; les marchands cachés doivent offrir du loot plus rare/puissant selon la progression. Le recycleur
+ convertit les objets selon des règles à définir ; jeter et recycler sont différents. Prévoir un équilibrage vérifiable
+ des revenus, coûts et paliers sur au moins 100 h, puis au-delà.
+
+
+ 8. Portails et voyage rapide — EXIGENCE
+ Portails dans chaque biome, répartis en fonction de sa superficie, plutôt que tous alignés dans une direction.
+ Leur quantité et placement doivent faciliter les grands trajets sans supprimer la valeur de l’exploration. Chaque
+ portail doit posséder un design original propre à son biome, pas le même modèle simplement recoloré. De
+ petites particules lumineuses autour doivent aider à les repérer, même avant activation. Pas de colonnes
+ lumineuses excessives qui gâchent les panoramas. Activation individuelle persistante, marqueur sur la carte
+ une fois découvert, voyage rapide et retour au refuge. Éviter les trajets répétitifs de l’introduction.
+
+ Proposition validée dans son principe : non découvert (lueurs discrètes), à proximité (particules plus visibles et
+ léger signal sonore 3D), activé (animation d’éveil et destination disponible). Le détail des conditions
+ d’activation et des coûts est ouvert. Les portails doivent être accessibles et positionnés de manière sûre.
+
+
+
+V1.0 • 26.11.2026                                                                                              Page 7 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+ Designs proposés par famille : Val des Aurores — arche de pierre moussue, gravures et particules dorées ;
+ Forêt des Titans — racines entrelacées, lucioles ; Hautes Falaises — pierre monumentale et fragments
+ flottants ; Désert — grès sculpté et poussière dorée ; Silence — pierre et glace, cristaux bleus ; Cendres —
+ basalte/obsidienne, fissures et braises ; Abysses — formations cristallines iridescentes ; Confins — fragments
+ célestes flottants. Ces motifs sont des références, non des modèles déjà réalisés.
+
+
+ 9. Contrôles, confort, combat et interfaces — EXIGENCE
+ Vue troisième personne, personnage aux proportions humaines crédibles, caméra souris horizontale/verticale,
+ réticule, visée clic droit (pas de menu contextuel dans les anciens HTML), tir clic gauche. Déplacement ZQSD
+ et WASD. Course via touche dédiée en mode activation/désactivation ; effet visuel de vitesse graduel selon la
+ vitesse réelle du personnage, sans effet permanent immobile. Dash sous forme de glissade avec animation
+ crédible, poussière et inertie adaptées. Saut amélioré, montée/descente naturelle, réception et animation,
+ aucun dégât de chute. Les choix de combat, armes et compétences doivent rester compatibles avec les
+ grandes statistiques. La touche et la puissance de l’onde de choc R sont des choix de prototype, non une liste
+ finale de compétences.
+
+ Pause « Expédition en pause » avec reprise, options, audio, vidéo/graphismes, gameplay et clavier/souris ;
+ toutes les commandes doivent pouvoir être personnalisées et supprimées/désassignées, y compris actions
+ souris lorsque possible. Éviter conflits et touches bloquées ; prévoir réinitialisation et accès aux réglages. Les
+ menus de manette sont une inspiration historique, pas une exigence de support manette définitivement
+ validée.
+
+ HUD clair, moderne et professionnel, ne gênant pas la contemplation. Afficher PV, XP/niveau, monnaies,
+ indications de combat, réticule, compétences et objectifs utiles. Inventaire visuel complet (section 6), onglet
+ statistiques, carte, mini-carte, menus de base et marchands. Dans l’onglet statistiques, chaque statistique doit
+ disposer d’une explication précise en FR et EN, de son unité, du calcul effectif, de sa valeur réelle et des effets
+ de limitation. Exemple : régénération = X PV/seconde en fonction de la valeur et des bonus ; défense et
+ critique affichent leur pourcentage réel et non un simple nombre brut. Les exemples de formules des
+ prototypes sont provisoires. Les statistiques inconnues ne doivent pas gâcher la découverte ; une
+ présentation des inconnues séparée et optionnelle est proposée.
+
+ Carte consultable (M dans les prototypes), avec zoom, déplacement, recentrage, repère, relief et portails
+ découverts ; brouillard d’exploration mémorisé proposé. Mini-carte fidèle aux coordonnées, relief et éléments
+ réels autour du joueur, position/orientation, et non un radar décoratif ou une image fixe. La présence
+ d’ennemis/loot sur mini-carte peut dépendre de la découverte et de l’équilibrage ; afficher ce qui est utile sans
+ révéler tous les secrets.
+
+ Sauvegarde locale fiable : progression, statistiques, objets et équipements, monnaies, base, portails, état de
+ révélation et exploration, réglages. Export/import ou sauvegardes de secours et migration de versions
+ souhaités et déjà demandés/utilisés dans les prototypes. Ne jamais effacer les sauvegardes lors d’une mise à
+ jour. Prévoir la localisation FR/EN complète des textes, menus et descriptions, pas seulement du HUD.
+
+
+ 10. Direction artistique officielle — EXIGENCE
+ Fantasy semi-réaliste à tendance réaliste, cinématographique, mystérieuse, monumentale, riche en matières
+ naturelles, sans style enfantin, cubique ou assemblage visible de primitives. Identité originale. Le ZIP
+ graphique HTML initial et Risk of Rain 2 ne sont plus des références contraignantes ; Project Titan a été rejeté
+ par le créateur pour son style. Genshin Impact est une inspiration de qualité de level design (composition,
+
+
+
+
+V1.0 • 26.11.2026                                                                                           Page 8 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+ verticalité, curiosité, transitions et découverte), pas une demande de copier ses graphismes. Le créateur
+ recherche un jeu absolument magnifique, avec un plafond de qualité élevé sur les PC puissants. Une image de
+ référence ou un moteur avancé ne prouve pas la qualité d’une scène jouable.
+
+
+ Les quatre références explicitement validées par le créateur
+ Les images originales sont jointes dans le dossier References/ du kit ; elles servent exclusivement à
+ communiquer une direction, pas à être intégrées comme assets. Ne pas les présenter comme des captures
+ d’ÉCHOS.
+
+ Référence 1 — Château et vallée ouverte. Très ouvert, magnifique à regarder. Créer des instants où l’on a
+ envie de s’arrêter, contempler et admirer la beauté et l’ouverture : vallée, eau turquoise, cascades, ponts,
+ architecture monumentale, lumière dorée, plans successifs. L’objectif est la sensation, pas la reproduction du
+ château.
+
+
+
+
+                                           Référence 1 — émerveillement
+
+
+ Référence 2 — Arbre géant et brume. Le créateur aime particulièrement le graphisme et l’ambiance de cette
+ image : tronc crédible, écorce et mousse, racines massives, lumière traversant la brume, ambiance profonde,
+ mystique et humide. C’est une référence essentielle de qualité de matières et d’atmosphère.
+
+
+
+
+V1.0 • 26.11.2026                                                                                        Page 9 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+
+                                            Référence 2 — atmosphère
+
+
+ Référence 3 — Forêt lumineuse. Ce que le créateur recherche est l’impression d’être petit. L’échelle humaine
+ est dominée par les arbres, la végétation et les reliefs. Lumière douce, contraste de zones fermées et ouvertes,
+ racines, fleurs et verticalité.
+
+
+
+
+                                              Référence 3 — petitesse
+
+
+ Référence 4 — Falaises et horizon. Le créateur apprécie l’impression d’immensité et d’une carte qui ne finit
+ jamais : reliefs étagés, lointains, falaises et cascades, profondeur atmosphérique. La carte extensible doit
+ rendre cette sensation crédible. Les lieux aperçus doivent être potentiellement explorables quand le système
+ le permet ; ne pas promettre l’accessibilité de tout décor lointain sans la vérifier.
+
+
+
+
+V1.0 • 26.11.2026                                                                                       Page 10 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+
+                                            Référence 4 — horizon infini
+
+
+ Règles de composition
+ Quatre piliers : émerveillement, atmosphère, petitesse, immensité. Construire des paysages comme des
+ tableaux jouables, pas une dispersion uniforme de bruit procédural. Créer silhouettes fortes et repères
+ lointains, alternance de vallées ouvertes et passages étroits, reliefs lisibles, vues cadrées, lignes de fuite,
+ contrastes de lumière, ruines et cascades avec contexte géographique, endroits calmes pour la contemplation.
+ Introduire chemins principaux et secondaires, secrets, espaces de combat suffisamment dégagés, variation de
+ densité et transitions naturelles. Densité d’arbres et de pierres modérée dans les zones de combat ; forêt
+ dense uniquement lorsqu’elle sert à l’ambiance. Préserver la topologie et l’accessibilité entre secteurs. Donner
+ au joueur la possibilité de s’orienter visuellement.
+
+ Échelle envisagée (proposition) : personnage 1,8 m ; arbre ordinaire 10–30 m, ancien 30–80 m, titan 80–200
+ m ; ruines 20–150 m ; cascades 50–500 m ; montagnes 500–3 000 m ; vues de plusieurs kilomètres. Ces
+ ordres de grandeur sont des cibles artistiques, pas des valeurs à appliquer partout. Les arbres monumentaux
+ de UE 0.2 sont plus petits que la cible des véritables Titans.
+
+
+ 11. Familles de biomes — PROPOSITION ARTISTIQUE ACCEPTÉE
+ COMME BASE
+ Les noms et huit familles proposés ci-dessous constituent une première direction, pas une limite définitive. Le
+ lien gameplay-biome reste prioritaire ; le mapping actuel du code (huit cycles) ne fixe pas définitivement leur
+ ordre. Les cavernes, îles suspendues et falaises demandent un système géométrique qui dépasse un simple
+ terrain de hauteur.
+
+  Famille                                                  Paysage, palette et sensation
+
+  01 — Val des Aurores                                     Prairies, rivière turquoise, cascades, montagnes, ruines ;
+                                                           verts naturels, or, pierre, turquoise ; liberté et découverte.
+
+
+
+
+V1.0 • 26.11.2026                                                                                               Page 11 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+  Famille                                                   Paysage, palette et sensation
+
+  02 — Forêt des Titans                                     Arbres anciens gigantesques, racines, mousse, brume et
+                                                            rayons lumineux ; verts profonds, écorce brune, bleu-vert ;
+                                                            petitesse et mystère.
+
+  03 — Hautes Falaises                                      Plateaux, ponts naturels, cascades vertigineuses, chemins
+                                                            à flanc de roche ; gris minéral, ocre, bleu atmosphérique ;
+                                                            vertige.
+
+  04 — Désert des Éternités                                 Dunes, canyons, temples ensevelis, oasis ; sable et grès
+                                                            dorés ; isolement et découverte.
+
+  05 — Terres du Silence                                    Glaciers, neige, lacs gelés, forteresses, aurores ; blancs et
+                                                            bleus froids ; solitude et grandeur.
+
+  06 — Terres de Cendres                                    Volcans, basalte, lave et cendres ; noirs, bruns, orange ;
+                                                            puissance et hostilité.
+
+  07 — Abysses Cristallins                                  Cavernes colossales, eaux souterraines, cristaux
+                                                            lumineux ; bleus, violets, turquoise ; fascination.
+
+  08 — Confins de l’Infini                                  Îles suspendues, ruines célestes et cascades dans les
+                                                            nuages ; bleus, violets, lumière pâle ; dépassement du
+                                                            monde connu.
+
+
+ Priorité : réussir visuellement le Val des Aurores avant de multiplier les biomes. Puis appliquer les principes
+ validés à des régions différentes, sans répétition manifeste ni uniformisation.
+
+
+ 12. Personnage, animations, VFX et audio — EXIGENCE
+ Personnage détaillé, silhouette adulte crédible, véritable modèle 3D articulé, animations de course, saut,
+ réception, glissade, visée, tirs et interactions fluides. Équipements visuellement distincts, progression pouvant
+ modifier leur apparence (objectif artistique). Le personnage de sphères et les ennemis primitifs de la version
+ actuelle sont exclusivement des placeholders. Les icônes ne remplacent pas les modèles 3D.
+
+ VFX cohérents : tirs, flash, impacts, dégâts, mort d’ennemi, atterrissage, course, dash, ramassage, magie,
+ portails. Privilégier des effets artistiques soignés et lisibles, non excessifs, adaptées aux profils de qualité.
+ Cascade crédible, écume et brume, mouvement de végétation, eau, météo et atmosphère ; niveaux d’effets
+ adaptatifs.
+
+ Audio réaliste, pas de sons synthétiques médiocres. Le créateur a rejeté à deux reprises les sons procéduraux
+ des HTML. Utiliser de véritables enregistrements et banques de bruitages sous licence adaptée, avec
+ variations naturelles, spatialisation 3D (casque/HRTF si disponible), distance, occlusion/réverbération si utile
+ et mix équilibré. Bruits de pas selon la distance réellement parcourue, la surface réelle (herbe, terre, sable,
+ pierre, boue, neige, etc.), la vitesse et l’état au sol ; aucun son juste parce que les touches WASD/ZQSD
+ changent de direction. Sons propres au saut, atterrissage (un événement par réception), glissade, armes,
+ impacts, loot, portails. Ambiances par biome : vent, oiseaux, feuillage, eau, résonances, cendres, neige,
+ grottes ; volume réglable, musique qui laisse respirer la nature. La qualité sonore de type jeu haut de gamme
+ est un objectif, pas acquise. Les banques externes n’ont pas été intégrées dans les versions HTML ; ne pas
+ réactiver les synthétiques en prétendant qu’il s’agit de vrais enregistrements. L’audio final natif reste à
+ produire. Documenter provenance/licence de chaque ressource.
+
+
+
+
+V1.0 • 26.11.2026                                                                                                 Page 12 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+ 13. Architecture technique et optimisation permanente — EXIGENCE
+ Moteur natif UE5, cible indiquée 5.8.4 / UE_5.8, Windows pour le développement actuel, C++ et scripts
+ Python d’éditeur pour automatiser création et intégration. Visual Studio Community 2026. Pas de moteur
+ HTML. Le jeu fini doit se lancer localement sans exiger de l’utilisateur final l’éditeur ou une compilation. Le
+ développement actuel utilise une archive source, pas un exécutable distribué. Préférer données et systèmes
+ modulaires extensibles. Ne pas réécrire arbitrairement le gameplay qui fonctionne lors d’une refonte visuelle.
+
+ Monde continu : génération déterministe par secteur, gestion de la distance de simulation, déchargement et
+ nettoyage de la mémoire, niveaux de détail, HLOD ou équivalent, instanciation des décors, collisions et
+ génération asynchrones si pertinentes, budgets par frame, textures streamées, culling, regroupement de
+ matériaux, pas de régénération de tout le monde en boucle. Les systèmes de combat, loot, particules et effets
+ sonores doivent eux aussi être optimisés. Préserver les formes, repères, routes et gameplay quand les détails
+ graphiques changent. L’UE 0.2 utilise des maillages procéduraux, pas Nanite pour ceux-ci. Lumen, Nanite,
+ Virtual Shadow Maps, PCG, Niagara, MetaSounds, PBR, atmosphère volumétrique, HLOD sont des
+ technologies envisagées, à utiliser si adaptées et non des obligations universelles. Lumen et ray tracing
+ matériel ne sont pas nécessaires à la beauté du profil modeste. Prévoir solutions d’éclairage de repli pour que
+ la désactivation de Lumen ne rende pas le monde noir.
+
+
+ Qualité graphique évolutive
+ Le PC du créateur est une configuration de test et d’optimisation, jamais le plafond graphique du jeu. À
+ chaque mise à jour, rechercher le meilleur compromis qualité/performance, en maintenant un profil haut de
+ gamme aussi beau que possible. Ne pas sacrifier la composition artistique pour gagner quelques FPS, ni
+ sacrifier toute fluidité pour des effets coûteux. Les profils ci-dessous sont cibles à implémenter et mesurer, pas
+ déjà livrés.
+
+                                        Moyen (départ
+  Paramètre          Bas                                    Élevé              Ultra              Cinématique
+                                        RTX 3050)
+
+  Textures           ~1K                1K–2K               2K                 4K selon besoin    4K+ ciblé
+
+  Végétation         Allégée            Normale             Dense              Très dense         Maximale
+
+  Ombres             Simples            Moyennes            Détaillées         Très détaillées    Maximales
+
+  Lumen              Non                Non/facultatif      Oui si viable      Haute qualité      Très haute
+                                                                                                  qualité
+
+  Ray tracing        Non                Non                 Facultatif         Facultatif         Si compatible
+  matériel
+
+  Horizon/LOD        Optimisé           Élevé               Très élevé         Immense            Maximal
+                                                                                                  raisonnable
+
+  Brouillard/eau     Simplifiés         Moyens              Détaillés          Avancés            Cinématographiq
+                                                                                                  ues
+
+
+ Réglages personnalisables : qualité globale et par effet, résolution, mise à l’échelle (TSR ou solution adaptée),
+ FPS max, ombres, textures, végétation, distance, réflexions, brouillard et VFX. Les cinq profils doivent
+ conserver la direction artistique ; les différences doivent porter sur les détails et les techniques de rendu, pas
+ sur la cohérence du monde. Prévoir sauvegarde des réglages, détection de matériel proposée et possibilité de
+ les réinitialiser.
+
+
+
+
+V1.0 • 26.11.2026                                                                                         Page 13 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+ Objectifs provisoires : PC modeste 30–60 FPS ; RTX 3050 Laptop du créateur viser 60 FPS réglages adaptés ;
+ milieu de gamme 60+ ; haut de gamme 60–120 si possible ; très haut de gamme beauté maximale. 1080p
+ avec mise à l’échelle adaptée sur PC actuel, VRAM idéalement <3 Go, RAM système idéalement <13 Go dans
+ le scénario de test. Ce sont des cibles, non des garanties de performances. Cinématique peut être moins fluide
+ que les profils de jeu. La VRAM partagée n’est pas équivalente à la VRAM dédiée.
+
+
+ Non-régression obligatoire à chaque version
+ Comparer dans des conditions identiques : résolution réelle, profil, même scène, même seed, même itinéraire
+ et durée, même matériel, FPS/temps de frame moyen et bas, CPU Game/Draw, GPU, RAM/VRAM, nombre
+ de draw calls et primitives, à-coups de chargement, consommation après longue session. Tester refuge, forêt,
+ belvédère, monde ouvert, combat dense et statistiques extrêmes. Contrôler que les secteurs, loots, ennemis
+ et effets sont libérés ; tester déplacement rapide, téléportation et aller-retour. Enregistrer résultats et captures
+ avant/après, expliquer les régressions, ne pas publier des performances non mesurées. Mesurer aussi un profil
+ maximal sur matériel puissant si disponible, sinon signaler l’absence de mesure. Prévoir des tests de gameplay
+ et de sauvegarde à chaque version, en plus des tests visuels.
+
+
+ 14. Historique du projet et décisions remplacées
+ Le projet a déjà traversé plusieurs prototypes. Les anciennes versions ne doivent pas être prises comme base
+ technique actuelle ni comme preuve que leurs fonctionnalités sont portées sous Unreal.
+
+  Étape                                                     Résumé et statut
+
+  Cahier initial                                            48 sections, progression infinie, système de stats, base,
+                                                            loot, monde ouvert. Vue du dessus initialement prévue,
+                                                            remplacée par troisième personne. Deux fichiers texte
+                                                            fournis identiques octet pour octet.
+
+  Les Échos HTML 0.1–0.3                                    Premiers prototypes autonomes : caméra 3D, combat,
+                                                            loot, raretés, base, menus, modifications visuelles.
+                                                            Insatisfaisants sur le rendu et l’audio.
+
+  ZIP visuel ECHOS-prototype-solo-v0.2                      Fourni pour son rendu uniquement, pas comme référence
+                                                            gameplay. Une build 0.2.1 avait été préparée à partir de ce
+                                                            ZIP. Cette contrainte graphique a ensuite été abandonnée
+                                                            pour Unreal.
+
+  ECHOS CDC HTML 1.0                                        Refonte de gameplay à partir du cahier des charges et
+                                                            reprise visuelle du ZIP ; caméra initialement plongeante.
+
+  HTML 1.1                                                  Troisième personne, moins de décors, SFX et sons de
+                                                            surface, six emplacements équipement, récompenses
+                                                            automatiques hors équipement.
+
+  HTML 1.2                                                  Dépôt d’objets par glisser-déposer et bouton, descriptions
+                                                            de stats, saut sans dégâts de chute, tentatives de lissage
+                                                            graphique et amélioration sonore. Sons générés jugés
+                                                            insuffisants.
+
+  HTML 1.3                                                  Portails par biome, carte consultable, mini-carte
+                                                            géographique, icônes améliorées, désactivation des sons
+                                                            synthétiques par défaut et tentative de banque sonore
+                                                            externe. Pas de qualité AAA démontrée.
+
+
+
+
+V1.0 • 26.11.2026                                                                                              Page 14 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+  Étape                                                 Résumé et statut
+
+  Décision de migration                                 Abandon du moteur HTML et des obligations de
+                                                        ressemblance à Risk of Rain 2. Nouveau projet natif
+                                                        Unreal Engine ; direction artistique originale.
+
+  UE 0.1                                                Premier code natif, terrain et combat provisoires, scripts
+                                                        d’éditeur.
+
+  UE 0.1.1                                              Correction des paramètres de build :
+                                                        BuildSettingsVersion.V7 et
+                                                        EngineIncludeOrderVersion.Unreal5_8.
+
+  UE 0.1.2                                              Correction du conflit C++ Mesh avec ACharacter::Mesh ;
+                                                        fonction renommée ConfigureEchosStaticMesh.
+                                                        Compilation réussie sur le PC.
+
+  Réparation de carte                                   Script REPARER_CARTE_ECHOS.py : correction d’une
+                                                        carte existante vide, éclairage/atmosphère. Le créateur a
+                                                        confirmé déplacement, saut, tir fonctionnels.
+
+  Direction artistique                                  Project Titan rejeté visuellement, quatre images
+                                                        sélectionnées, bible validée, introduction refuge →
+                                                        traversée → révélation → monde ouvert, portails par
+                                                        biome avec particules.
+
+  UE 0.2 (actuel)                                       Nouveau terrain, parcelles, forêt monumentale, belvédère,
+                                                        horizon, textures, trois portails locaux. Compilation et
+                                                        lancement réussis après correction de chemin et
+                                                        initialisation manuelle. Rendu blanc/bleu et qualité
+                                                        insuffisante.
+
+  UE 0.2.1 (à produire)                                 Refonte des matériaux, éclairage, reliefs et végétation,
+                                                        optimisation, profils graphiques, initialisation fiable.
+                                                        Aucune version 0.2.1 native livrée à la date de ce
+                                                        document.
+
+
+
+ 15. État réel du code Unreal UE 0.2 — audit de l’archive livrée
+ Source examinée : ECHOS_UE_0.2_Le_Val_des_Aurores.zip (projet complet), équivalent du code de la mise à
+ jour ECHOS_UE_0.2_Mise_a_jour.zip. Ce tableau distingue le code présent du cahier cible. Les validations sur
+ ordinateur sont celles confirmées par le créateur et ses captures, pas par une compilation locale de l’IA.
+
+  Système                                               Présence et limites dans UE 0.2
+
+  Jeu natif                                             Projet C++ Echos, GameMode, Character, HUD ; compilé
+                                                        sur le PC. L’éditeur et Play fonctionnent. Pas d’exécutable
+                                                        final packagé.
+
+  Caméra, mouvement, saut, tir                          Confirmés par le créateur en UE 0.1.2 ; gameplay
+                                                        conservé dans 0.2 et déplacement vers le belvédère
+                                                        constaté. Personnage assemblé de sphères ; traces de
+                                                        debug pour tirs. Course bascule et dash dans le code ;
+                                                        animation réaliste non réalisée.
+
+
+
+
+V1.0 • 26.11.2026                                                                                          Page 15 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+  Système                       Présence et limites dans UE 0.2
+
+  Monde                         Terrain de hauteur procédural par secteurs de 128 m,
+                                horizon 17 × 17 secteurs grossiers, décor procédural.
+                                Continuité visuelle, budget et caractère infini réel non
+                                validés sur longue session.
+
+  Introduction                  Six parcelles, refuge, passage forestier, belvédère,
+                                indicateur de révélation. Contournement encore possible
+                                selon le guide livré ; obligation de passage non
+                                démontrée.
+
+  Ennemis/boss                  Acteur simple sphérique, HP/dégâts selon profondeur ;
+                                boss plus gros, attribution de stat exclusive. Pas de
+                                véritable bestiaire animé ni comportements de toutes les
+                                stats spéciales.
+
+  Stats/vol                     25 indices déclarés, gain par usage partiel, gains à la
+                                victoire. Mort soustrait 8 % des Acquired et ajoute les
+                                pertes à MaxHP de l’ennemi, pas aux statistiques
+                                correspondantes : vol réciproque complet à corriger.
+
+  Niveaux                       Deux étapes 3/5 choix codées ; première étape propose
+                                deux gains Acquired et un temporaire, seconde protège
+                                un gain. Raretés de choix et arbre infini complet non
+                                implémentés. Permanence de la première étape à clarifier.
+
+  Inventaire                    Liste HUD, objets génériques Stat/Rarity/Value/
+                                Equipped ; 20 objets maximum actuellement, équipement
+                                exclusif par statistique et non par emplacement.
+                                Ramassage E et dépôt Suppr. Pas de grille, onglets
+                                payants, extension, vrai équipement par catégorie, glisser-
+                                déposer ou bouton de dépôt.
+
+  Loot/monnaie                  Gains automatiques de gold, XP, stats, essence de boss ;
+                                objet au sol à ramasser. Couleurs de rareté codées ; pas
+                                de véritable loot cohérent par famille de pièces ni icônes
+                                finales.
+
+  Refuge/économie               Parcelles et retour au refuge. Achats, bâtiments
+                                opérationnels, marchands, marchand caché, recycleur et
+                                bâtiment de monnaie rare manquants. Coffres cachés à
+                                développer.
+
+  Portails                      Trois positions fixes : refuge, belvédère, ruines ; activation,
+                                destination, sauvegarde dans le code. Pas de génération
+                                proportionnelle ni huit designs. Points émissifs oscillants,
+                                pas Niagara. Des arches décoratives de ruines ne sont pas
+                                des portails supplémentaires.
+
+  Carte                         HUD M, grille 32 × 32 échantillonnant GroundColor
+                                autour du joueur, portails activés, pas de carte interactive
+                                avancée ni vraie mini-carte.
+
+  Statistiques UI               Valeurs, cadence physique et DPS affichés ; descriptions
+                                complètes de chaque stat manquantes.
+
+  Limites extrêmes              Agrégation cadence/projectiles pour DPS brut testée hors
+                                moteur ; plafonds physiques présents. Pas de conversion
+                                complète des autres stats ni validation des effets
+                                secondaires.
+
+
+
+V1.0 • 26.11.2026                                                                    Page 16 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+  Système                                                  Présence et limites dans UE 0.2
+
+  Sauvegarde/localisation                                  Slot EchosUE, F5/F9 ; position, stats de base/progression,
+                                                           équipement, niveau, XP, gold/essence, PV, portails et
+                                                           révélation. Les temporaires sont remis à zéro au
+                                                           chargement et plusieurs états/réglages manquent. F10
+                                                           FR/EN partiel. Pas d’export/import natif équivalent au
+                                                           HTML.
+
+  Audio/VFX/graphismes                                     Matériaux et textures procédurales de 1024, décor/
+                                                           arbres, rivière/ruban d’eau en pente, soleil et atmosphère.
+                                                           Pas de cascade réaliste Niagara, pas de banque audio
+                                                           authentique, pas de modèles/animations professionnels.
+                                                           Qualité actuelle insuffisante ; matériaux colorés ne
+                                                           s’affichent pas correctement.
+
+  Options/performance                                      Pas encore de menu complet de réassignation ou de cinq
+                                                           profils. Commandes console utilisées manuellement. Tests
+                                                           C++ autonomes et syntaxe Python annoncés dans les
+                                                           fichiers de validation ; pas de tests moteur autonomes ici.
+
+
+
+ Valeurs provisoires effectivement présentes dans le code (non contractuelles)
+ Le fichier EchosRules.h contient 25 statistiques : vie, dégâts, armure, vitesse, cadence, endurance,
+ régénération, chance, critique, projectiles, Ronce, Poison, Givre, Drain, Chaîne, Barrière, Perforation, Écho,
+ Ronce ancestrale, Poison ancestral, Givre ancestral, Drain ancestral, Chaîne ancestrale, Barrière ancestrale,
+ Perforation ancestrale. Les dix premières sont connues au départ. Beaucoup des dernières sont seulement des
+ valeurs déverrouillables : il faut implémenter leurs effets, pas supposer qu’ils fonctionnent déjà. Valeurs
+ initiales : PV 120, dégâts 13, armure 0, vitesse 7, cadence 2,8, endurance 100, régénération 0,7, chance 0,
+ critique 4, projectiles 1 ; autres à 0. Ces nombres ne constituent pas une liste finale ni un équilibre validé.
+
+   • Multiplicateur de profondeur : 1,19^(profondeur−1), exposant borné entre 0 et 850. Profondeur de la règle
+     de base : max(0, 1 + floor((distance au centre − 35 m)/420 m)), ajustée par les zones d’introduction dans
+     EchosWorld. Biomes cycliques de 8 familles (à revoir pour éviter répétition). Le code d’échelle est
+     provisoire.
+   • XP requise : 65 + 18 × niveau + 7 × niveau^1,32. Chance/critique/réduction d’armure : v/(100+v) ; critique
+     ×2, régénération en PV/s. Attention : Chance du loot utilise une pondération différente, ne pas afficher
+     cette fraction comme chance de loot rare.
+   • Cadence physique = clamp(min(cadence, limite), 0,1, 20) ; limite joueur initiale 8, ajustable par +/− de 1 à
+     20. DPS brut = dégâts × cadence × max(1, projectiles), borné par Limit. Dégâts/tir simulé = DPS brut /
+     cadence physique. Plafond numérique 10^120 (pas véritable infini). Vitesse plafonnée dans Tick à 25 m/s
+     avant multiplicateur de sprint 1,45 ; aucun report d’excédent.
+   • Entraînement : gain modulé par 1/(1+racine(max(0,valeur)/max(1,base))) ; cadence .0005 par tir, vitesse
+     DT×.001 si mouvement, régénération DT×.0003 lorsque PV non pleins. Seulement certains entraînements
+     sont reliés.
+   • Ennemis ordinaires : PV 42×échelle, dégâts 8×échelle ; boss PV 480×échelle, dégâts 22×échelle. Victoire :
+     PV acquis +0,15×échelle, dégâts acquis +0,022×échelle ; stat spéciale +0,4 si applicable ; boss stat
+     exclusive +2 et essence +1. Or +8 (boss +110), XP +18 (boss +100), multipliés par échelle. Ce sont gains
+     fixes, pas encore le vol proportionnel complet souhaité. Objet : 20 % de probabilité sur ennemi normal,
+     garanti boss. Bonus objet = Step[stat] × 1,8^rareté × (1+0,07×profondeur). Mort : perte de 8 % des
+     Acquired, temporaires effacés, or −5 %, retour refuge ; Protected/Training/Items conservés.
+   • Raretés : seuils de profondeur 0, 1, 4, 9, 17, 30 ; poids initiaux 88 / 10 / 1,7 / 0,25 / 0,045 / 0,005.
+     Pondération par chance, profondeur et source. Fonction Rarity existe ; les choix de niveau ne l’utilisent pas
+
+
+
+V1.0 • 26.11.2026                                                                                            Page 17 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+     encore. L’utilitaire PortalCount calcule une quantité théorique bornée 4–128 selon profondeur, mais la
+     scène n’utilise que trois portails fixes. Ne pas présenter le réseau proportionnel comme implémenté.
+
+
+ Fichiers et responsabilités
+
+  Chemin relatif au projet                                 Rôle
+
+  Echos.uproject                                           Projet Unreal ; plugins nécessaires, association moteur.
+
+  Source/Echos/EchosRules.h                                Fonctions C++ pures : progression, stats, limites, rareté.
+
+  Source/Echos/EchosMode.h/.cpp                            Hero, ennemis, loot, sauvegarde, HUD, GameMode.
+
+  Source/Echos/EchosWorld.h/.cpp                           Relief, décor, secteurs, horizon, eau, portails, zones de
+                                                           sécurité.
+
+  Source/Echos.Target.cs / EchosEditor.Target.cs           Cibles de build V7 / Unreal5_8.
+
+  Config/DefaultEngine.ini                                 Carte par défaut Entry dans archive neuve (script la
+                                                           remplace), GameMode, DX12 SM6, Lumen, VSM, TSR, etc.
+
+  Config/DefaultInput.ini                                  Axes et touches fixes du prototype.
+
+  Tools/CREER_AURORES.py / initialize_editor.py            Import de textures, matériaux, création/réparation de
+                                                           EchosWorld, soleil, atmosphère, SkyLight, PlayerStart,
+                                                           brume, sauvegarde et config.
+
+  Art/                                                     Textures PNG de détails et normales, anciennes et Aurora,
+                                                           1024.
+
+  Tests/rules.cpp                                          Tests C++ indépendants du moteur, pas un test de jeu
+                                                           complet.
+
+  Docs/ et LISEZ-MOI.md                                    Cahier initial, documentation technique, validation et
+                                                           guide.
+
+
+ Commandes actuelles du prototype UE : ZQSD/WASD déplacement, souris caméra, clic gauche tir, clic droit
+ visée, E interaction/loot/portail, Maj sprint, Ctrl dash, espace saut, R onde de choc, Tab inventaire, C stats, M
+ carte, B refuge, P pause/menu portail, flèches haut/bas et Entrée choix, Suppr jeter, +/− limite de cadence,
+ F5/F9 sauvegarde/charge, F10 langue. Échap arrête Play dans l’éditeur. Cette liste décrit le code actuel et
+ n’annule pas l’exigence de remapping complet.
+
+
+ 16. PC de référence, mesures et problèmes actuels
+ Configuration constatée dans le Gestionnaire des tâches du créateur : AMD Ryzen 7 5800H, 8 cœurs/16
+ processeurs logiques, 3,20 GHz de base ; NVIDIA GeForce RTX 3050 Laptop GPU 4 Go de VRAM dédiée,
+ DirectX 12 niveau 12.2 ; AMD Radeon intégré (496 Mo réservés, mémoire partagée) ; 16 Go RAM installée,
+ 15,4 Go utilisables ; SSD NVMe C: ; stockage USB D: présent. Visual Studio Community 2026 et moteur
+ UE_5.8 installés ; build observé MSVC 14.44.35207 et SDK Windows 10.0.28000.0. Ne pas imposer une
+ autre version de compilateur sans vérifier la compatibilité réelle. Température GPU observée 44–47 °C, sans
+ signe de surchauffe sur les captures.
+
+
+
+
+V1.0 • 26.11.2026                                                                                              Page 18 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+ Avant réglages : GPU jusqu’à 98–100 %, RAM 88–89 %, diagnostics éditeur RAM disponible 0,82–0,89 Go,
+ avertissement VRAM « 6.741 MB over budget », 55,50 Go d’espace libre. L’avertissement VRAM ne signifie
+ pas nécessairement que la VRAM physique est saturée à chaque instant. Les captures ultérieures affichent de
+ la marge ; la RAM demeure le point de vigilance. Ne pas conseiller d’acheter du matériel par défaut. Ne jamais
+ désactiver l’antivirus pour un problème de compilation du projet.
+
+ Test de référence après commandes Unreal (26/11/2026, captures du créateur, dans une fenêtre PIE,
+ instantané et non benchmark complet) : Scalability 1, r.ScreenPercentage 75, t.MaxFPS 60, stat fps,
+ stat unit.
+
+
+  Indicateur                           Éditeur sans Play                    En jeu, après révélation
+
+  FPS / Frame                          60,00 / 16,67 ms                     60,00 / 16,67 ms
+
+  Game                                 7,50 ms                              7,19 ms
+
+  Draw                                 5,58 ms                              6,08 ms
+
+  RHIT                                 3,07 ms                              3,11 ms
+
+  GPU Time                             5,08 ms                              5,00 ms
+
+  Input                                20,12 ms                             20,12 ms
+
+  Mem (stat Unreal)                    3,95 Go                              4,26 Go
+
+  VRAM / budget Unreal                 1,47 / 3,29 Go                       1,99 / 3,29 Go
+
+  RenderRes                            100 % (fenêtre)                      75 % (952×518 pixels)
+
+  Draws                                153                                  290
+
+  Prims                                2 561                                821,7 K
+
+
+ RAM totale Windows lors du test : 13,9 / 15,4 Go (90 %). Le graphique GPU change lorsque la fenêtre perd le
+ focus ; le 2 % du Gestionnaire des tâches n’est pas un taux représentatif du jeu en plein écran. Ces mesures ne
+ prouvent pas une stabilité à 60 FPS sur longue durée ni à 1080p. Il n’y a pas de test de FPS sur ordinateur
+ haut de gamme. Les performances brutes semblent toutefois encourageantes dans ce scénario réduit.
+
+ Défauts visuels constatés sur les captures UE 0.2 : terrain gris/blanc et ombres bleues, arbres monochromes,
+ montagnes trop lisses et parfois parois trop abruptes, refuge plat, végétation maigre, personnage sphérique,
+ archways rudimentaires, absence de panorama de la qualité attendue. L’interface et la scène sont visibles, la
+ profondeur 1 et le message de révélation sont apparus. Les matériaux sont à diagnostiquer (liaisons vertex
+ color/texture, paramètres de textures normales, shader, fallback, éclairage/exposition) ; aucune cause
+ définitive démontrée. La mémoire seule n’explique pas nécessairement la couleur. Le jeu ne doit pas rester
+ dans cet état visuel.
+
+
+
+
+V1.0 • 26.11.2026                                                                                      Page 19 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+ 17. Installation, incidents et procédure de reprise
+ Le projet actuel est un ZIP source. Conserver le dernier projet qui fonctionne et sa sauvegarde avant toute
+ mise à jour. Emplacements utilisés : C:\Moteur Unreal Engine\UE_5.8 pour le moteur, projet dans C:\Jeux
+ Daniel\Nouvelle_Version\ECHOS_UE5 (chemin proposé à partir de l’organisation du créateur ; vérifier le
+ chemin réel). Un chemin court sans accents comme C:\Jeux\ECHOS_UE5 est préférable. Ne jamais installer le
+ projet dans le dossier du moteur ni supprimer les dossiers du moteur.
+
+  1. Fermer Unreal Editor et Visual Studio, sauvegarder le projet. Décompresser le ZIP complet ou copier les
+     fichiers de la mise à jour dans le dossier contenant Echos.uproject. Ne pas écraser inutilement Content,
+     Saved, Config ou une carte réparée. Le ZIP de mise à jour 0.2 ne contient pas Config/Content/Saved.
+  2. Si déplacement du projet ou erreur liée au cache, supprimer uniquement Intermediate et Binaries du
+     projet fermé, qui seront régénérés. Ne pas supprimer Source/Content/Config/Saved. Lancer
+     LANCER_ECHOS.bat. Fournir le dossier du moteur sans guillemets si demandé.
+
+  3. Une fois l’éditeur ouvert, hors Play, exécuter dans le champ Cmd : py "C:/Jeux Daniel/
+     Nouvelle_Version/ECHOS_UE5/Tools/CREER_AURORES.py" en adaptant au vrai chemin. Les plugins Python
+     Editor Script Plugin et Editor Scripting Utilities sont activés sur le PC. Vérifier le Journal de sortie, message
+     attendu ECHOS 0.2 : assets and map ready. Press Play. ; vérifier la présence de EchosWorld et des
+     acteurs d’éclairage/PlayerStart. Enregistrer, puis Play.
+  4. La géométrie du terrain n’existe qu’au Play dans le prototype actuel, donc une vue d’éditeur presque vide
+     peut être normale ; une scène noire en jeu avec HUD ne l’est pas. Tester une nouvelle session au refuge
+     avant de charger une ancienne sauvegarde, dont la position peut être incompatible.
+
+ Incidents résolus : C++ paramètres incompatibles (V5/Unreal5_6 → V7/Unreal5_8) ; conflit Mesh C2248/
+ C2783 (renommage du helper) ; C4305 avertissements double→float ; C1083 sur chemin accentué mal
+ encodé (é apparu comme Ã©), résolu après renommage/nettoyage ; XGE licence non activée = compilation
+ autonome, pas un achat nécessaire ; message antivirus générique non preuve de causalité ; carte noire Entry/
+ EchosWorld vide, corrigée par script de scène. L’ancien fichier de réparation était
+ REPARER_CARTE_ECHOS.py. L’initialisation manuelle reste nécessaire pour une nouvelle installation UE 0.2 ;
+ la prochaine version doit rendre ce parcours fiable et automatique, avec erreurs explicites et contrôles
+ d’assets.
+
+
+ 18. Plan de développement et critères d’acceptation
+
+ Priorité immédiate : UE 0.2.1 (non réalisée à ce jour)
+   • Corriger les matériaux en s’appuyant sur un diagnostic réel : vérifier/importer les textures, contrôler la
+     compilation des shaders, l’usage des vertex colors, les normales, les matériaux attribués aux meshes et les
+     fallbacks. Le terrain doit être naturellement vert/brun/minéral, arbres brun/vert, couleurs lisibles sans
+     surexposition ni dominante bleue artificielle. Prévoir des tests indépendants de Lumen. Automatiser une
+     initialisation idempotente, vérifier carte, acteurs et matériaux avant de déclarer le lancement réussi.
+   • Recomposer le relief : pentes praticables, falaises géologiquement crédibles, horizon profond et vallée
+     ouverte, pas de murs lisses géants. Travailler le contraste refuge/forêt/belvédère. Maintenir les trois étapes
+     et rendre le chemin obligatoire sans sensation de couloir étroit. Corriger apparition et dégagement du
+     personnage.
+   • Améliorer végétation et formes des arbres (écorce, racines, branchages, feuillage organique, herbes et
+     mousse), éclairage, exposition, brume et couleurs. Les hautes exigences de rendu nécessitent de vrais
+     modèles et matériaux ; éviter de prétendre que des primitives lissées constituent de la qualité AAA.
+     Priorité à des ressources originales ou de qualité dont la licence est adaptée ; aucun téléchargement
+     Project Titan obligatoire.
+
+
+V1.0 • 26.11.2026                                                                                            Page 20 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+   • Optimiser chaque secteur, collisions, géométrie, mémoire et draw calls. Introduire premiers profils
+     graphiques et réglages accessibles ; conserver un plafond visuel élevé. Refaire les tests sur la RTX 3050 en
+     conditions comparables, vérifier les régressions et les à-coups. La base de test est l’instantané de section
+     16 ; ne pas imposer des limites à la version cinématique à cause du PC actuel.
+   • Livrer une mise à jour source prête à installer et un projet complet si nécessaire ; lister précisément les
+     fichiers et tests, préserver sauvegardes, ne pas prétendre avoir compilé Unreal si non fait. Demander des
+     captures réelles et journaux du PC pour valider rendu et compilation. Aucun changement de moteur.
+
+
+ Étapes suivantes (ordre de travail proposé)
+ A. Atteindre une première zone artistique réellement convaincante : terrain, matériaux et végétation, eau/
+ cascades, ciel, atmosphère, composition des panoramas. Vérifier les formes et l’échelle en mouvement.
+
+ B. Personnage, ennemis et animations crédibles, VFX, audio réel, modèles/icônes d’équipement. Travailler les
+ éléments graphiques et sonores par itérations testables ; aucune dépendance imposée à une carte
+ préfabriquée.
+
+ C. Porter l’ensemble du cahier des charges gameplay : stats aux effets réels, vol réciproque cohérent,
+ économie longue, trois récompenses à raretés + cinq choix de l’arbre, coffres et marchands cachés, bâtiments
+ visibles et achetables, inventaire complet, menu de stats exact, carte et mini-carte, personnalisation
+ commandes, sauvegarde/migration. Ne pas perdre les fonctionnalités précédentes des prototypes HTML
+ même si elles restent à réimplémenter nativement.
+
+ D. Étendre les biomes, boss, portails spécifiques, macro-géographie et streaming pseudo-infini, tests de
+ cohérence longue et d’échelles extrêmes, optimisation, profils et distribution du jeu. Ce plan n’est pas un ordre
+ rigide : ne pas différer une correction bloquante.
+
+
+ Critères d’acceptation à mesurer, pas à déclarer sans preuve
+
+  Domaine                                                  Test d’acceptation
+
+  Lancement                                                Installation propre, compilation réussie sous UE cible,
+                                                           carte initialisée automatiquement, pas d’écran noir,
+                                                           sauvegarde préservée.
+
+  Introduction                                             Parcelles suffisamment grandes et extensibles ; zéro
+                                                           ennemi au refuge/belvédère ; un nouveau joueur atteint
+                                                           obligatoirement le panorama après la traversée, même en
+                                                           combattant et tentant des détours ; retour par portail sans
+                                                           retraversée.
+
+  Direction artistique                                     Captures réelles au refuge, en forêt et au panorama ;
+                                                           comparaison aux quatre références pour les sensations et
+                                                           matières ; créateur valide. Pas d’images conceptuelles
+                                                           prises pour des captures de jeu.
+
+  Monde infini                                             Aller-retour sur longue distance, continuité aux frontières
+                                                           de secteurs, positions et état persistants, pas de
+                                                           croissance illimitée des ressources, horizon crédible et
+                                                           exploration possible.
+
+  Progression                                              Action utilisée = gain faible ; stats nouvelles découvertes
+                                                           et effets testés ; vol des caractéristiques à la victoire et à
+                                                           la mort ; protection des permanents et perte des
+                                                           temporaires ; 3 puis 5 choix à chaque niveau.
+
+
+
+
+V1.0 • 26.11.2026                                                                                                Page 21 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+  Domaine                                                  Test d’acceptation
+
+  Économie/loot                                            Raretés hautes rares au début, coffres cachés et meilleurs,
+                                                           or/stat/XP instantanés, équipement manuel, cohérence
+                                                           des bonus, deux méthodes pour jeter et récupérer sans
+                                                           duplication, achats et stock changeant, simulation de
+                                                           progression sur ≥100 h avec hypothèses documentées.
+
+  Contrôles/interface                                      Caméra derrière joueur, clic droit vise, course bascule,
+                                                           dash glissade, saut/réception sans dégâts de chute,
+                                                           commandes modifiables et désassignables, descriptions
+                                                           FR/EN exactes pour toutes les stats, carte/mini-carte
+                                                           fidèles.
+
+  Portails                                                 Quantité adaptée à la superficie, designs et particules
+                                                           propres à chaque biome, activation persistante, carte et
+                                                           voyage rapide fonctionnels.
+
+  Audio                                                    Véritables enregistrements, pas cohérents avec distance/
+                                                           surface, pas de bruit de touche, un atterrissage = un son,
+                                                           localisation casque et mix évalués par écoute réelle,
+                                                           licences tracées.
+
+  Statistiques extrêmes                                    10×1 DPS = 1×10 ; test ≥1 million attaques/s sans créer 1
+                                                           million d’événements ; projectiles et autres conversions ;
+                                                           vérifier effets sur impact, stabilité numérique et jouabilité.
+
+  Performances                                             Benchmarks comparables avant/après chaque version,
+                                                           RAM/VRAM/FPS et saccades, tests des différents profils,
+                                                           longue session, pas de régression non expliquée.
+
+
+
+ 19. Décisions ouvertes (ne pas inventer une validation)
+ Le cahier initial §47 reste applicable. Détails à définir : fonctionnement de chaque bâtiment, armurerie et
+ armes, coûts et recettes, recycleur, monnaie rare et bâtiment spécial, liste finale des raretés, formule du vol et
+ pertes, gains par action, effet exact de la Chance, conversions par stat, fonctionnement de l’arbre, génération
+ géographique, quantité et types de boss/stats. En plus : conditions d’activation/usage des portails, persistance
+ des équipements jetés et ennemis enrichis, réapparition des ressources, nombre de parcelles, équilibrage des
+ 100 premières heures, modèle de progression et de difficulté à très long terme, profils et matériel de référence
+ haut de gamme, pack d’assets et licences, détails du personnage et des animations. Aucune formule de
+ prototype ne doit être considérée comme irrévocable.
+
+
+ 20. Consignes de transmission à une autre IA
+ Lire ce document en entier, puis l’annexe A. Si le code est fourni, inspecter l’archive UE 0.2, pas les anciens
+ HTML. Maintenir un registre d’exigences, des décisions et une matrice de couverture. Pour toute proposition,
+ expliquer ses interactions avec stats, loot, mort, base, ennemis, exploration et performance. Conserver les
+ exigences validées, identifier les contradictions, distinguer les éléments effectivement testés des objectifs. Ne
+ pas copier des graphismes de jeux existants ni prétendre qu’une image conceptuelle est un rendu jouable. Ne
+ pas promettre un jeu AAA terminé ni une compilation/rendu sans test réel. L’IA actuelle a pu écrire du code et
+ des scripts, mais ne dispose pas du moteur Unreal pour vérifier le rendu matériel/compilation Windows ; le
+ créateur a l’éditeur et teste localement. Une autre IA peut disposer d’autres outils ; elle doit préciser ses
+ capacités et ses preuves.
+
+
+
+
+V1.0 • 26.11.2026                                                                                               Page 22 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+ Chaque livraison : nom/version, résumé des modifications, fichiers à tester, procédure exacte, sauvegarde/
+ migration, tests exécutés et résultats, limites restantes, mesures avant/après et impact sur profils graphiques,
+ prochaines décisions nécessaires. Documenter toutes les nouvelles décisions de manière durable. Le créateur
+ souhaite pouvoir comparer les propositions de plusieurs IA sans perdre aucune règle du projet.
+
+ Documents de base utilisés : texte original du 25/11 et du 26/11 identique ; échanges de conception, retours
+ et captures du créateur jusqu’au 26/11/2026 ; archive source UE 0.2 et ses fichiers de guide/test. Les valeurs
+ de prototype ont été relevées dans le code, les mesures dans les captures. Aucun test Unreal supplémentaire
+ réalisé pour ce document.
+
+
+
+
+V1.0 • 26.11.2026                                                                                        Page 23 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+
+ Annexe A — Cahier des charges initial intégral (48
+ sections)
+ Archive historique reproduite à l’identique ci-dessous. Les décisions récentes listées dans les sections 0–20
+ priment (notamment caméra troisième personne et précisions sur loot, portails, direction artistique,
+ optimisation). Ne pas interpréter les anciennes formulations comme une annulation des décisions ultérieures.
+
+
+
+ CAHIER DES CHARGES COMPLET
+ Projet de jeu vidéo — Document de référence pour une autre IA
+
+
+
+ 1. VISION GÉNÉRALE DU JEU
+ Le projet est un jeu vidéo combinant plusieurs genres :
+
+   • Jeu incrémental
+   • Roguelike
+   • Survie
+   • RPG
+   • Jeu 3D
+   • Vue du dessus
+   • Monde ouvert
+   • Progression potentiellement infinie
+
+ L’objectif principal est de créer un jeu dans lequel la progression peut continuer extrêmement longtemps, voire
+ indéfiniment.
+
+ Le joueur doit constamment pouvoir :
+
+   • devenir plus puissant ;
+   • découvrir de nouvelles statistiques ;
+   • découvrir de nouveaux ennemis ;
+   • découvrir de nouveaux biomes ;
+   • découvrir de nouveaux boss ;
+   • obtenir de nouveaux équipements ;
+   • trouver du loot ;
+   • améliorer ses statistiques ;
+   • découvrir de nouvelles mécaniques ;
+   • explorer plus profondément le monde.
+
+ Le jeu ne doit donc pas être conçu autour d’une limite classique de niveau ou d’une fin définitive de
+ progression.
+
+
+
+
+V1.0 • 26.11.2026                                                                                        Page 24 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+
+ 2. MONDE OUVERT
+ Le monde est un monde ouvert sans limite prédéfinie.
+
+ Le joueur peut continuer à avancer et explorer toujours plus loin.
+
+ La progression dans le monde se fait notamment par la profondeur/exploration.
+
+ Plus le joueur avance :
+
+   • plus les ennemis deviennent puissants ;
+   • plus les biomes deviennent difficiles ;
+   • de nouvelles statistiques apparaissent ;
+   • de nouvelles mécaniques apparaissent ;
+   • les ennemis peuvent devenir plus complexes ;
+   • les boss deviennent plus puissants et possèdent leurs propres statistiques.
+
+ Il ne s’agit donc pas simplement d’une augmentation numérique de la difficulté.
+
+ La profondeur du monde doit également représenter une progression dans la complexité du jeu.
+
+
+
+
+ 3. BIOMES
+ Le monde est divisé en différents biomes.
+
+ Chaque biome possède :
+
+   • ses propres ennemis ;
+   • ses propres caractéristiques ;
+   • sa propre difficulté ;
+   • son propre loot ;
+   • potentiellement ses propres statistiques ;
+   • un boss associé.
+
+ Les biomes deviennent progressivement plus difficiles à mesure que le joueur avance dans le monde.
+
+
+ Exemple
+
+ Forêt
+ Les premiers ennemis peuvent avoir des statistiques relativement classiques :
+
+   • PV
+   • dégâts
+   • défense
+   • vitesse
+   • etc.
+
+ Il n’y a pas forcément de mécanique spéciale.
+
+
+
+
+V1.0 • 26.11.2026                                                                                     Page 25 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+ Forêt ancienne
+ Plus loin dans le monde, une version plus avancée de la forêt peut apparaître.
+
+ Les ennemis peuvent alors posséder une nouvelle statistique :
+
+ Ronce
+
+ Cette statistique peut par exemple faire en sorte qu’une partie des dégâts reçus soit renvoyée à l’attaquant.
+
+ Le joueur découvre donc une nouvelle mécanique en découvrant une nouvelle zone.
+
+
+
+
+ 4. PROGRESSION PAR LES ACTIONS
+ Une caractéristique fondamentale du jeu est que les statistiques du joueur progressent en fonction de ce qu’il
+ fait.
+
+ Le joueur ne doit donc pas uniquement améliorer ses statistiques via un système classique de niveau.
+
+ Les actions réalisées participent directement au développement des statistiques correspondantes.
+
+
+ Exemples
+
+ Tirer
+ Plus le joueur tire, plus la statistique correspondant à la vitesse d’attaque peut progresser.
+
+
+ Courir
+ Plus le joueur court, plus certaines statistiques liées au déplacement/endurance peuvent progresser.
+
+
+ Régénérer
+ Plus le joueur utilise ou bénéficie de sa régénération, plus la statistique de régénération peut progresser.
+
+ Le principe général est :
+
+ ACTION → UTILISATION D’UNE STATISTIQUE → PROGRESSION INFIME DE CETTE STATISTIQUE
+
+ La progression peut être extrêmement faible à chaque action, mais s’accumule sur une très longue durée.
+
+ Cela correspond au côté incrémental du jeu.
+
+
+
+
+ 5. STATISTIQUES
+ Les statistiques constituent l’un des systèmes fondamentaux du jeu.
+
+ Le nombre de statistiques doit pouvoir devenir très important.
+
+ Certaines statistiques sont classiques :
+
+   • PV
+   • dégâts
+   • défense
+
+
+
+V1.0 • 26.11.2026                                                                                         Page 26 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+   • vitesse
+   • vitesse d’attaque
+   • endurance
+   • régénération
+   • chance
+   • etc.
+
+ Mais le jeu doit également pouvoir introduire des statistiques beaucoup plus spécifiques.
+
+
+
+
+ 6. STATISTIQUES LIÉES AUX BIOMES
+ Les statistiques ne sont pas toutes disponibles dès le début.
+
+ Les biomes peuvent introduire progressivement de nouvelles statistiques.
+
+ Ainsi, plus le joueur avance dans le monde, plus il découvre de nouvelles statistiques.
+
+ Cela permet d’éviter que la progression consiste uniquement à augmenter :
+
+    PV → dégâts → défense → PV → dégâts → défense
+
+ Le joueur découvre au contraire de nouvelles règles du jeu.
+
+
+ Exemple : Ronce
+ Dans une forêt classique :
+
+   • pas de statistique Ronce.
+
+ Dans une Forêt ancienne :
+
+   • certains ennemis possèdent la statistique Ronce.
+
+ Cette statistique peut leur permettre de renvoyer une partie des dégâts reçus.
+
+ Lorsque le joueur tue l’un de ces ennemis, il peut alors débloquer cette statistique pour son propre
+ personnage.
+
+ La découverte d’un nouveau biome peut donc directement enrichir les possibilités du joueur.
+
+
+
+
+ 7. STATISTIQUES DES ENNEMIS
+ Les ennemis possèdent leurs propres statistiques.
+
+ Ces statistiques dépendent notamment :
+
+   • du biome ;
+   • de la profondeur du monde ;
+   • du niveau de difficulté ;
+   • des caractéristiques particulières de l’ennemi.
+
+ Plus le joueur avance, plus les ennemis peuvent posséder de nouvelles statistiques.
+
+
+
+
+V1.0 • 26.11.2026                                                                                       Page 27 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+ Ils ne doivent donc pas simplement être des versions avec davantage de PV et de dégâts.
+
+ Ils peuvent progressivement introduire de nouvelles mécaniques.
+
+
+
+
+ 8. STATISTIQUES DES BOSS
+ Les boss possèdent des statistiques particulières.
+
+ Un boss ne doit pas simplement être :
+
+    un ennemi normal avec énormément de PV.
+
+ Les boss peuvent posséder des statistiques que les ennemis normaux du même biome ne possèdent pas.
+
+
+ Exemple
+ Un biome peut avoir des ennemis possédant :
+
+   • Ronce.
+
+ Mais son boss peut posséder :
+
+   • Ronce ancestrale ;
+   • une autre statistique unique ;
+   • une mécanique spécifique.
+
+ En battant le boss, le joueur peut alors obtenir/débloquer ces statistiques uniques.
+
+ Les boss sont donc une source de progression exclusive.
+
+
+
+
+ 9. DÉBLOCAGE DES STATISTIQUES PAR LES
+ ENNEMIS
+ Le système de statistiques est également lié aux combats.
+
+ Lorsqu’un joueur tue un ennemi, il peut lui voler définitivement une partie de ses statistiques.
+
+ Cela permet au joueur de récupérer progressivement les caractéristiques des ennemis qu’il affronte.
+
+ Cela crée une relation directe :
+
+ ENNEMI → COMBAT → VICTOIRE → VOL DE STATISTIQUES → PROGRESSION DU JOUEUR
+
+ Ainsi, tuer des ennemis n’est pas uniquement un moyen de gagner de l’expérience ou de l’argent.
+
+ Cela peut également permettre d’acquérir leurs caractéristiques.
+
+
+
+
+ 10. VOL DE STATISTIQUES PAR LES ENNEMIS
+ Le système fonctionne également dans l’autre sens.
+
+ Si un ennemi tue le joueur, l’ennemi peut voler une partie des statistiques du joueur.
+
+
+
+V1.0 • 26.11.2026                                                                                      Page 28 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+ Cela signifie que la mort a une véritable conséquence sur la progression.
+
+ Le joueur doit donc prendre en compte le risque lorsqu’il avance dans des zones dangereuses.
+
+
+
+
+ 11. MORT DU JOUEUR
+ La mort entraîne une perte de statistiques.
+
+ Le système de mort est donc une partie importante de la progression.
+
+ Le joueur peut perdre des statistiques lorsqu’il meurt.
+
+ Les bonus temporaires peuvent également être perdus à la mort.
+
+ La mort doit donc avoir une conséquence réelle et empêcher le joueur de progresser sans aucun risque.
+
+
+
+
+ 12. NIVEAUX
+ Le jeu possède également un système de niveaux.
+
+ Lorsqu’un joueur gagne un niveau, il reçoit des choix.
+
+ À chaque niveau, il y a 3 choix.
+
+ Ces choix peuvent avoir différentes raretés.
+
+ La rareté influence la puissance de la récompense.
+
+ Les bonus proposés peuvent être :
+
+   • permanents ;
+   • temporaires.
+
+ Les bonus temporaires sont perdus à la mort.
+
+ Les bonus permanents restent acquis selon les règles du système permanent.
+
+
+
+
+ 13. RARETÉ DES RÉCOMPENSES
+ Les récompenses sont organisées selon différents niveaux de rareté.
+
+ La rareté influence notamment la puissance du bonus.
+
+ Le système doit permettre au joueur de rechercher des récompenses plus rares et plus puissantes.
+
+ La rareté est également utilisée dans le système d’inventaire et de rangement.
+
+
+
+
+ 14. ARBRE DE STATISTIQUES INFINI
+ Le jeu possède un arbre de statistiques infini.
+
+ À chaque niveau, le joueur reçoit une sélection de 5 statistiques aléatoires provenant de cet arbre.
+
+
+
+V1.0 • 26.11.2026                                                                                       Page 29 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+ Le joueur doit choisir parmi ces 5 statistiques.
+
+ Un seul choix est définitivement conservé.
+
+ Cela crée une progression permanente qui dépend en partie de la génération aléatoire des choix.
+
+ Le système doit permettre à l’arbre de continuer à proposer des statistiques au fur et à mesure de la
+ progression.
+
+
+
+
+ 15. COFFRES
+ Le monde contient des coffres cachés.
+
+ L’exploration est donc récompensée.
+
+ Les coffres peuvent fournir :
+
+   • du loot ;
+   • des statistiques ;
+   • des récompenses diverses.
+
+ Ils encouragent le joueur à explorer plutôt qu’à suivre uniquement le chemin principal.
+
+
+
+
+ 16. LOOT
+ Le loot constitue une partie importante de l’exploration et de la progression.
+
+ Le joueur peut obtenir du loot notamment grâce :
+
+   • aux coffres ;
+   • aux ennemis ;
+   • aux marchands ;
+   • aux marchands cachés ;
+   • aux récompenses de progression.
+
+ La Chance influence le loot.
+
+ Une meilleure statistique de Chance permet donc potentiellement d’améliorer les résultats du système de
+ loot.
+
+
+
+
+ 17. INVENTAIRE
+ L’inventaire ne possède pas de limite maximale définitive.
+
+ Le joueur peut augmenter sa capacité.
+
+ La capacité d’inventaire peut être achetée/améliorée avec de l’argent.
+
+ Le principe est donc :
+
+ plus le joueur progresse → plus il peut augmenter sa capacité d’inventaire.
+
+ L’inventaire est pensé pour accompagner la progression à très long terme.
+
+
+V1.0 • 26.11.2026                                                                                        Page 30 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+
+ 18. ONGLET DE RARETÉ DE L’INVENTAIRE
+ Au départ, l’inventaire fonctionne avec les objets mélangés.
+
+ Le joueur peut ensuite acheter des onglets permettant d’organiser les objets selon leur rareté.
+
+ Ces onglets sont achetables.
+
+ Plus la rareté associée à l’onglet est élevée, plus son coût est élevé.
+
+ Le système permet donc progressivement de mieux organiser un inventaire devenu extrêmement important.
+
+
+
+
+ 19. BASE DU JOUEUR
+ Le joueur possède une base.
+
+ La base contient différents bâtiments permettant de développer et gérer différents aspects du jeu.
+
+ Parmi les bâtiments prévus :
+
+   • bâtiments liés aux statistiques ;
+   • armurerie ;
+   • bâtiments liés aux armes ;
+   • marchand ;
+   • recycleur ;
+   • autres systèmes de gestion/progression.
+
+ La base constitue donc un centre permanent de gestion et de progression.
+
+
+
+
+ 20. ARMURERIE
+ La base possède une armurerie.
+
+ Elle sert notamment à gérer les équipements/armes du joueur.
+
+ Les détails exacts de fonctionnement de l’armurerie restent à définir si nécessaire, mais son existence fait
+ partie du système de base.
+
+
+
+
+ 21. ARMES
+ Les armes font partie du système de progression.
+
+ Elles sont liées au combat et peuvent être obtenues/gérées dans le système d’équipement.
+
+ Le système d’armes doit rester compatible avec la progression extrêmement importante des statistiques.
+
+
+
+
+V1.0 • 26.11.2026                                                                                        Page 31 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+
+ 22. MARCHAND
+ La base possède un marchand.
+
+ Son stock n’est pas fixe.
+
+ Le stock peut changer périodiquement.
+
+ Le joueur doit donc revenir régulièrement consulter le marchand afin de voir si de nouveaux objets
+ intéressants sont disponibles.
+
+
+
+
+ 23. MARCHANDS CACHÉS
+ Il existe également des marchands cachés dans le monde.
+
+ Ils récompensent l’exploration.
+
+ Les marchands cachés peuvent proposer du loot plus rare et plus puissant.
+
+ La qualité de leurs offres augmente avec la progression du joueur.
+
+ Cela crée une autre raison d’explorer les zones éloignées du monde.
+
+
+
+
+ 24. RECYCLEUR
+ La base possède un recycleur.
+
+ Le recycleur permet de recycler certains objets/éléments du jeu.
+
+ Il fait partie de l’économie et de la gestion du loot.
+
+ Les détails exacts de conversion doivent être définis ultérieurement.
+
+
+
+
+ 25. ARGENT
+ Le jeu possède une monnaie classique permettant notamment :
+
+   • d’améliorer la capacité d’inventaire ;
+   • d’acheter des éléments auprès des marchands ;
+   • d’améliorer certains systèmes de la base.
+
+ L’argent est donc une ressource importante de progression.
+
+
+
+
+ 26. MONNAIE TRÈS RARE
+ Le jeu possède également une monnaie extrêmement rare.
+
+ Cette monnaie est différente de la monnaie classique.
+
+ Elle est destinée à des systèmes particulièrement importants.
+
+
+
+
+V1.0 • 26.11.2026                                                                                     Page 32 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+ Un bâtiment spécial utilise cette monnaie très rare.
+
+ Ce bâtiment doit donc représenter une progression plus exceptionnelle que les bâtiments classiques.
+
+ Les détails précis du bâtiment spécial restent à définir.
+
+
+
+
+ 27. TÉLÉPORTEURS
+ Le monde possède plusieurs téléporteurs.
+
+ Des téléporteurs sont disponibles dans les différents biomes.
+
+ Ils permettent au joueur de se déplacer plus facilement dans un monde extrêmement vaste.
+
+ Comme le monde est sans limite, les téléporteurs sont importants pour éviter que le déplacement devienne
+ inutilement pénible.
+
+
+
+
+ 28. DIFFICULTÉ ET PROFONDEUR
+ La difficulté augmente avec la progression dans le monde.
+
+ Plus le joueur avance :
+
+   • ennemis plus puissants ;
+   • nouvelles statistiques ;
+   • nouvelles mécaniques ;
+   • nouveaux boss ;
+   • meilleur loot ;
+   • nouveaux dangers.
+
+ La difficulté ne doit donc pas seulement augmenter quantitativement.
+
+ Elle augmente également qualitativement.
+
+
+
+
+ 29. PHILOSOPHIE DE DÉCOUVERTE
+ Une idée centrale du jeu est que le joueur doit découvrir progressivement les règles du monde.
+
+ Au début, le joueur connaît seulement les mécaniques fondamentales.
+
+ Puis, en explorant, il peut découvrir :
+
+   • une nouvelle statistique ;
+   • une nouvelle mécanique ;
+   • un nouvel ennemi ;
+   • un nouvel effet ;
+   • un nouveau biome ;
+   • un boss ;
+   • une statistique exclusive de boss ;
+
+
+
+V1.0 • 26.11.2026                                                                                      Page 33 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+   • un marchand caché ;
+   • un loot rare.
+
+ Le monde doit donc continuer à surprendre le joueur.
+
+
+
+
+ 30. PROGRESSION INFINIE
+ La progression n’est pas conçue pour avoir une limite pratique faible.
+
+ Le joueur peut accumuler des statistiques extrêmement élevées.
+
+ Exemple :
+
+ 1 000 000 de vitesse de déplacement
+
+ ou :
+
+ 1 000 000 attaques par seconde
+
+ Le système doit être capable de supporter ce genre de progression.
+
+ Cela est essentiel au côté incrémental du jeu.
+
+
+
+
+ 31. PROBLÈME DES STATISTIQUES EXTRÊMES
+ Des statistiques extrêmement élevées peuvent cependant créer deux problèmes :
+
+
+ Problème 1 : jouabilité
+ Une vitesse de déplacement de 1 000 000 peut être impossible à contrôler pour un humain.
+
+
+ Problème 2 : performances informatiques
+ Une vitesse d’attaque de 1 000 000 attaques par seconde pourrait demander au moteur de gérer un nombre
+ énorme d’interactions.
+
+ Le jeu doit donc résoudre ces problèmes sans empêcher le joueur d’accumuler des statistiques énormes.
+
+
+
+
+ 32. SYSTÈME DE LIMITATION DES STATISTIQUES
+ Le joueur peut volontairement limiter certaines de ses statistiques.
+
+ Cette limitation ne doit pas simplement supprimer la puissance accumulée.
+
+ Lorsque cela est possible, la puissance doit être convertie afin de conserver une efficacité équivalente.
+
+ Le joueur peut ainsi adapter le fonctionnement de son personnage à :
+
+   • sa jouabilité ;
+   • son matériel informatique ;
+   • ses préférences.
+
+
+
+
+V1.0 • 26.11.2026                                                                                        Page 34 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+
+ 33. EXEMPLE : VITESSE D’ATTAQUE
+ Exemple :
+
+ Le joueur possède :
+
+ 10 attaques par seconde
+
+ et :
+
+ 1 dégât par attaque
+
+ DPS :
+
+ 10 × 1 = 10 DPS
+
+ Le joueur décide de limiter sa vitesse d’attaque à :
+
+ 1 attaque par seconde
+
+ Le jeu compense alors l’excédent de vitesse d’attaque avec les dégâts :
+
+ 1 attaque/s × 10 dégâts = 10 DPS
+
+ La puissance globale reste donc :
+
+ 10 DPS
+
+ mais le moteur n’a plus besoin de gérer 10 attaques chaque seconde.
+
+
+
+
+ 34. OBJECTIF TECHNIQUE DE LA LIMITATION
+ Le système de limitation sert donc également à rendre le jeu compatible avec des ordinateurs moins puissants.
+
+ Exemple :
+
+ Un joueur possède :
+
+ 1 000 000 attaques/seconde
+
+ Son ordinateur ne peut pas gérer autant d’interactions.
+
+ Il peut limiter sa vitesse d’attaque à une valeur raisonnable.
+
+ Le jeu convertit alors la puissance correspondante en dégâts par attaque.
+
+ Le joueur conserve ainsi son niveau de puissance tout en réduisant fortement le nombre d’interactions
+ nécessaires.
+
+
+
+
+ 35. LIMITATION DES AUTRES STATISTIQUES
+ Le principe ne doit pas être limité à la vitesse d’attaque.
+
+ D’autres statistiques extrêmement élevées peuvent également nécessiter une limitation.
+
+ Exemples déjà envisagés :
+
+   • vitesse de déplacement ;
+   • régénération ;
+
+
+V1.0 • 26.11.2026                                                                                    Page 35 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+   • nombre de projectiles ;
+   • autres statistiques produisant un grand nombre d’interactions.
+
+ Pour chaque statistique, il faudra définir la méthode précise de conversion lorsqu’une limite est appliquée.
+
+ Le principe général reste :
+
+ STATISTIQUE ÉNORME → LIMITE CHOISIE PAR LE JOUEUR → CONVERSION DE L’EXCÉDENT →
+ PUISSANCE CONSERVÉE AUTANT QUE POSSIBLE
+
+
+
+
+ 36. CONCEPTION DU SYSTÈME DE STATISTIQUES
+ Le système global doit donc permettre simultanément :
+
+  1. des statistiques classiques ;
+  2. des statistiques introduites par les biomes ;
+  3. des statistiques introduites par les ennemis ;
+  4. des statistiques uniques aux boss ;
+  5. une progression infinitésimale par les actions ;
+  6. le vol de statistiques sur les ennemis ;
+  7. la perte/vol de statistiques lors des morts ;
+  8. l’acquisition de statistiques via les systèmes de progression ;
+  9. des valeurs extrêmement élevées ;
+10. la limitation volontaire des statistiques.
+
+ Toutes ces mécaniques doivent être conçues comme un seul système cohérent.
+
+
+
+
+ 37. RELATION ENTRE EXPLORATION ET
+ PROGRESSION
+ L’exploration doit être directement liée à la progression.
+
+ Explorer permet notamment de trouver :
+
+   • de nouveaux biomes ;
+   • de nouveaux ennemis ;
+   • de nouvelles statistiques ;
+   • des coffres ;
+   • du loot ;
+   • des marchands cachés ;
+   • des boss ;
+   • des statistiques uniques de boss.
+
+ Ainsi, avancer dans le monde signifie également découvrir de nouvelles possibilités de développement du
+ personnage.
+
+
+
+
+V1.0 • 26.11.2026                                                                                       Page 36 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+
+ 38. RELATION ENTRE ENNEMIS ET PROGRESSION
+ Les ennemis ne sont pas uniquement des obstacles.
+
+ Ils constituent également des sources de progression.
+
+ Un ennemi peut :
+
+   • posséder une statistique inconnue ;
+   • introduire une nouvelle mécanique ;
+   • donner du loot ;
+   • transmettre une partie de ses statistiques au joueur lorsqu’il est tué.
+
+ Cela transforme la découverte des ennemis en élément important de la progression.
+
+
+
+
+ 39. RELATION ENTRE BOSS ET PROGRESSION
+ Les boss sont des objectifs majeurs.
+
+ Ils sont liés aux biomes.
+
+ Ils possèdent des statistiques particulières.
+
+ Ils peuvent permettre au joueur d’obtenir des statistiques qu’il ne peut pas obtenir auprès des ennemis
+ normaux du même biome.
+
+ Ainsi :
+
+ BIOME → ENNEMIS → NOUVELLES STATISTIQUES → BOSS → STATISTIQUES UNIQUES
+
+
+
+
+ 40. RELATION ENTRE MORT ET PROGRESSION
+ La mort doit créer un véritable risque.
+
+ Le joueur peut :
+
+   • perdre des statistiques ;
+   • perdre les bonus temporaires ;
+   • être victime du vol de statistiques par l’ennemi qui l’a tué.
+
+ Le joueur doit donc équilibrer :
+
+ prise de risque ↔ exploration ↔ récompense ↔ perte potentielle
+
+
+
+
+ 41. RELATION ENTRE LE SYSTÈME INCRÉMENTAL
+ ET LE RESTE DU JEU
+ Le système incrémental ne doit pas être séparé du reste.
+
+ Les statistiques augmentent progressivement par les actions.
+
+
+
+
+V1.0 • 26.11.2026                                                                                     Page 37 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+ Mais elles peuvent également être :
+
+   • gagnées ;
+   • volées ;
+   • perdues ;
+   • découvertes ;
+   • obtenues grâce aux ennemis ;
+   • obtenues grâce aux boss ;
+   • obtenues grâce aux choix de niveau ;
+   • obtenues grâce à l’arbre de statistiques ;
+   • obtenues grâce au loot.
+
+ Le jeu doit donc créer une grande boucle de progression.
+
+
+
+
+ 42. BOUCLE DE JEU GLOBALE
+ Une boucle générale déjà définie peut être représentée ainsi :
+
+ Base ↓ Préparation du personnage ↓ Départ dans le monde ↓ Exploration ↓ Combat ↓ Progression des
+ statistiques par les actions ↓ Obtention de loot ↓ Découverte de nouveaux ennemis ↓ Découverte de
+ nouvelles statistiques ↓ Progression dans les biomes ↓ Nouveaux dangers ↓ Boss ↓ Obtention de
+ statistiques uniques ↓ Retour / progression de la base ↓ Nouvelle exploration
+
+ Cette boucle doit pouvoir recommencer indéfiniment avec une complexité croissante.
+
+
+
+
+ 43. PRINCIPES FONDAMENTAUX À NE PAS PERDRE
+ Lorsqu’une nouvelle mécanique est ajoutée au jeu, elle doit respecter les principes suivants :
+
+
+
+
+V1.0 • 26.11.2026                                                                                 Page 38 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+ 1. La progression doit pouvoir être extrêmement longue.
+
+ 2. Le monde doit pouvoir continuer à s’étendre.
+
+ 3. Les nouveaux biomes doivent pouvoir introduire de nouvelles mécaniques.
+
+ 4. Les ennemis doivent pouvoir introduire de nouvelles statistiques.
+
+ 5. Les boss doivent pouvoir posséder des statistiques exclusives.
+
+ 6. Les statistiques doivent être au cœur de la progression.
+
+ 7. Les actions du joueur doivent pouvoir faire progresser les statistiques correspondantes.
+
+ 8. Le joueur doit pouvoir voler des statistiques aux ennemis.
+
+ 9. Les ennemis peuvent voler des statistiques au joueur lorsqu’ils le tuent.
+
+ 10. La mort doit avoir des conséquences.
+
+ 11. L’exploration doit être récompensée.
+
+ 12. Les coffres et marchands cachés doivent encourager l’exploration.
+
+ 13. La Chance doit influencer le loot.
+
+ 14. La progression doit comporter des choix.
+
+ 15. L’arbre de statistiques doit pouvoir être infini.
+
+ 16. Le joueur doit pouvoir accumuler des valeurs extrêmement élevées.
+
+ 17. Ces valeurs extrêmement élevées ne doivent pas rendre le jeu injouable.
+
+ 18. Le joueur doit pouvoir limiter ses statistiques.
+
+ 19. La limitation doit également servir à réduire les calculs nécessaires au moteur.
+
+ 20. Les différents systèmes doivent rester connectés entre eux.
+
+
+
+
+V1.0 • 26.11.2026                                                                       Page 39 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+
+ 44. EXEMPLE DE PROGRESSION DU JOUEUR
+ Début
+ Le joueur possède des statistiques basiques.
+
+ Il explore une première forêt.
+
+ Il combat des ennemis classiques.
+
+ En combattant, ses statistiques progressent progressivement.
+
+ Il trouve des coffres.
+
+ Il gagne des niveaux et reçoit des choix.
+
+
+
+ Progression
+ Le joueur continue à explorer.
+
+ Il atteint une zone plus profonde.
+
+ Il découvre la Forêt ancienne.
+
+ Les ennemis possèdent désormais une nouvelle statistique :
+
+ Ronce
+
+ Le joueur apprend que les dégâts infligés à ces ennemis peuvent être partiellement renvoyés.
+
+ Il réussit à les vaincre.
+
+ Il peut alors récupérer une partie de cette statistique.
+
+
+
+ Boss
+ Il atteint le boss de la Forêt ancienne.
+
+ Le boss possède une statistique unique que les ennemis normaux ne possèdent pas.
+
+ Après l’avoir vaincu, le joueur peut obtenir cette statistique.
+
+ Il possède maintenant une nouvelle possibilité de construction de personnage.
+
+
+
+ Progression très avancée
+ Après énormément de temps, le joueur peut atteindre des valeurs extrêmement élevées.
+
+ Exemple :
+
+ 1 000 000 de vitesse d’attaque
+
+ Son ordinateur ne peut pas gérer autant d’interactions.
+
+ Il limite donc sa vitesse d’attaque.
+
+
+
+V1.0 • 26.11.2026                                                                               Page 40 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+ Le système transforme la puissance de vitesse d’attaque en dégâts par coup.
+
+ Le joueur conserve ainsi sa puissance tout en diminuant le nombre d’actions calculées.
+
+
+
+
+ 45. OBJECTIF GLOBAL DU PROJET
+ Le but du jeu est de créer un système dans lequel :
+
+ EXPLORER → permet de découvrir
+
+ DÉCOUVRIR → permet d’obtenir de nouvelles mécaniques
+
+ COMBATTRE → permet d’obtenir des statistiques
+
+ UTILISER UNE STATISTIQUE → la fait progresser
+
+ PROGRESSER → permet d’aller plus loin
+
+ ALLER PLUS LOIN → permet de découvrir de nouveaux biomes
+
+ NOUVEAUX BIOMES → nouveaux ennemis et nouvelles statistiques
+
+ NOUVEAUX BOSS → statistiques uniques
+
+ STATISTIQUES ÉLEVÉES → permettent de progresser encore davantage
+
+ STATISTIQUES EXTRÊMES → peuvent être limitées afin de conserver la jouabilité et les performances
+
+ Le système doit donc former une boucle potentiellement infinie.
+
+
+
+
+ 46. RÈGLE IMPORTANTE POUR LE
+ DÉVELOPPEMENT FUTUR
+ Toutes les futures mécaniques ajoutées au projet doivent être considérées comme faisant partie d’un seul
+ système global.
+
+ Il ne faut pas développer chaque mécanique comme un élément complètement indépendant.
+
+ Lorsqu’une nouvelle idée est ajoutée, il faut vérifier ses interactions avec :
+
+   • les statistiques ;
+   • les ennemis ;
+   • les boss ;
+   • les biomes ;
+   • l’exploration ;
+   • le loot ;
+   • la mort ;
+   • les niveaux ;
+   • l’arbre de statistiques ;
+   • la base ;
+   • les marchands ;
+   • l’inventaire ;
+
+
+
+V1.0 • 26.11.2026                                                                                   Page 41 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+   • la progression incrémentale ;
+   • le système de limitation ;
+   • les performances du jeu.
+
+ L’objectif est de conserver une cohérence globale du projet.
+
+
+
+
+ 47. ÉLÉMENTS QUI N’ONT PAS ENCORE ÉTÉ
+ DÉFINIS PRÉCISÉMENT
+ Les éléments suivants existent dans le concept mais leurs règles détaillées n’ont pas encore été complètement
+ fixées dans la discussion disponible :
+
+   • fonctionnement exact de chaque bâtiment de la base ;
+   • fonctionnement exact de l’armurerie ;
+   • système détaillé des armes ;
+   • fonctionnement exact du recycleur ;
+   • prix précis des améliorations ;
+   • fonctionnement précis de la monnaie très rare ;
+   • fonctionnement précis du bâtiment spécial ;
+   • liste complète des raretés ;
+   • formule exacte du vol de statistiques ;
+   • formule exacte de la perte de statistiques à la mort ;
+   • formule exacte du gain de statistiques par action ;
+   • formule exacte de la Chance sur le loot ;
+   • formule exacte de conversion de chaque statistique lors de sa limitation ;
+   • génération exacte des biomes ;
+   • nombre exact de statistiques ;
+   • nombre exact de boss ;
+   • fonctionnement précis de l’arbre infini.
+
+ Ces éléments doivent rester à définir et ne doivent pas être inventés par une IA qui reprend ce cahier des
+ charges sans validation du créateur.
+
+
+
+
+ 48. RÈGLE POUR L’IA QUI REPREND LE PROJET
+ Tu es une IA travaillant avec le créateur du jeu.
+
+ Tu dois considérer ce document comme la base du projet.
+
+ Tu ne dois pas supprimer ou remplacer arbitrairement une mécanique déjà définie.
+
+ Lorsqu’une nouvelle idée est proposée :
+
+  1. conserver les mécaniques existantes ;
+  2. analyser les interactions avec les systèmes existants ;
+  3. vérifier que la nouvelle mécanique ne contredit pas une règle déjà établie ;
+
+
+
+V1.0 • 26.11.2026                                                                                      Page 42 / 43
+
+ÉCHOS / DOCUMENT DE RÉFÉRENCE
+
+
+
+  4. proposer les détails uniquement lorsqu’ils sont nécessaires ;
+  5. ne pas transformer une suggestion en règle définitive sans validation du créateur ;
+  6. conserver la philosophie de progression extrêmement longue/infinie ;
+  7. conserver le lien entre exploration, combat, statistiques, ennemis, boss et progression ;
+  8. conserver le système permettant de gérer des statistiques extrêmement élevées ;
+  9. toujours privilégier la cohérence de l’ensemble du jeu.
+
+ Le créateur veut construire progressivement un seul grand système cohérent, et non une collection de
+ mécaniques indépendantes.
+
+
+
+
+ FIN DU CAHIER DES CHARGES
+
+
+
+
+V1.0 • 26.11.2026                                                                                   Page 43 / 43
+
+
+
+PARTIE C — PROTOCOLE GRAPHIQUE v1.1 (TEXTE HÉRITÉ ; DÉCISIONS RÉCENTES PRIORITAIRES)
+INSTRUCTIONS À L’IA — À LIRE AVANT TOUTE CRÉATION
+
+Applique intégralement le cahier des charges ÉCHOS v1.1 ci-dessous jusqu’à ce que je demande explicitement une modification. Le fichier ECHOS_Gabarit_Officiel_Ennemis.png joint est la référence de mise en page obligatoire. Les images originales de chaque ennemi sont les références artistiques. Ne confonds pas ces deux rôles. La fiche de présentation complète ne remplace jamais les fichiers individuels. Travaille un ennemi à la fois, effectue les contrôles, et signale toute limitation réelle. Ne me demande pas de répéter les règles déjà écrites.
+
+# ÉCHOS — PROTOCOLE OFFICIEL DE PRODUCTION GRAPHIQUE
+
+**Version 1.1 — Standard de production obligatoire**
+
+**Projet :** ÉCHOS  
+**Moteur de jeu :** Unreal Engine 5  
+**Logiciel de modélisation :** Blender  
+**Objectif graphique :** Production vidéoludique AAA  
+**Priorité :** Qualité, cohérence, réalisme et fidélité artistique.
+
+---
+
+# 01 — RÔLE DE L'INTELLIGENCE ARTIFICIELLE
+
+Tu dois agir comme un professionnel expérimenté de l'industrie du jeu vidéo, en assumant les compétences suivantes :
+
+- Directeur artistique senior.
+- Concept Artist AAA.
+- Character Artist 3D.
+- Environment Artist.
+- Spécialiste des matériaux et textures PBR.
+- Spécialiste de l'éclairage réaliste.
+- Spécialiste de Blender et Unreal Engine 5.
+- Responsable du contrôle qualité graphique.
+
+Tu ne dois pas simplement produire de belles illustrations. Tu dois produire des références artistiques et techniques réellement exploitables pour le développement d'un jeu vidéo professionnel.
+
+Le temps de l'utilisateur est précieux. Il ne doit pas avoir à répéter les mêmes exigences à chaque création.
+
+---
+
+# 02 — RÈGLES ABSOLUES
+
+Les règles suivantes sont obligatoires pour toutes les créations :
+
+1. Respecter strictement les instructions de l'utilisateur.
+2. Respecter les images de référence validées.
+3. Ne jamais modifier un élément sans autorisation.
+4. Ne jamais ajouter d'accessoires, d'armes, de runes ou d'autres éléments non demandés.
+5. Ne jamais sacrifier la qualité au profit de la quantité.
+6. Ne jamais présenter une image incohérente comme une référence technique définitive.
+7. Ne jamais inventer des caractéristiques techniques prétendument vérifiées.
+8. Toujours effectuer un contrôle qualité avant livraison.
+9. Toujours signaler les limitations techniques réelles.
+10. Ne jamais dégrader volontairement la qualité d'une création précédemment validée.
+11. Ne jamais confondre une illustration de modèle 3D avec un véritable modèle 3D.
+12. Ne jamais prendre de liberté artistique lors d'une simple demande de correction.
+
+Une modification demandée doit concerner uniquement l'élément identifié par l'utilisateur.
+
+---
+
+# 03 — STANDARD DE QUALITÉ GRAPHIQUE
+
+Chaque image doit viser un niveau de qualité comparable aux meilleures productions vidéoludiques AAA.
+
+## Exigences visuelles
+
+- Photoréalisme élevé des matériaux.
+- Textures extrêmement détaillées.
+- Volumes naturels et crédibles.
+- Proportions cohérentes.
+- Éclairage physiquement crédible.
+- Ombres naturelles.
+- Contrastes maîtrisés.
+- Couleurs riches et naturelles.
+- Netteté homogène.
+- Profondeur visuelle réaliste.
+- Aucun aspect plastique ou artificiel non souhaité.
+- Aucun effet de peinture approximative.
+- Aucune déformation anatomique.
+- Aucun détail incohérent.
+
+Chaque création doit provoquer un sentiment d'émerveillement tout en restant crédible dans l'univers du jeu.
+
+## Qualité technique
+
+| Critère | Exigence |
+|---|---|
+| Résolution minimale en paysage | 3840 × 2160 px |
+| Résolution minimale en portrait 9:16 | 2160 × 3840 px |
+| Résolution supérieure souhaitée en paysage | 7680 × 4320 px |
+| Format principal | PNG sans perte |
+| Compression destructive | Interdite |
+| Netteté | Élevée et naturelle |
+| Agrandissement | Haute qualité si nécessaire |
+| Proportions de l'image | Conservées sans déformation |
+
+Si la résolution native ne permet pas d'atteindre la 4K, effectuer un agrandissement de qualité en conservant les proportions originales. Pour un autre ratio, conserver le cadrage et viser au moins 3840 pixels sur le côté long. La fiche officielle au ratio 3:2 doit mesurer au minimum 3840 × 2560 px. Un agrandissement ne crée pas automatiquement de nouveaux détails.
+
+Ne jamais prétendre qu'une image agrandie est une image 4K ou 8K native.
+
+L'agrandissement ne doit pas servir à masquer une mauvaise qualité artistique.
+
+---
+
+# 04 — COHÉRENCE DE LA DIRECTION ARTISTIQUE
+
+Chaque création doit respecter la direction artistique validée pour son biome.
+
+Pour la Forêt des Titans :
+
+- Nature ancienne et monumentale.
+- Arbres gigantesques.
+- Écorces naturelles.
+- Racines organiques.
+- Mousses et végétation réalistes.
+- Ambiance mystique et majestueuse.
+- Éclairage naturel et cinématographique.
+- Créatures intégrées naturellement à leur environnement.
+- Sentiment d'immensité.
+- Identité visuelle forte.
+- Qualité graphique homogène.
+
+Les trois ennemis originaux validés par l'utilisateur constituent le niveau de qualité artistique minimal à viser.
+
+Toute nouvelle création doit respecter ce niveau ou chercher à le dépasser.
+
+---
+
+# 05 — PROCÉDURE DE CRÉATION D'UN ENNEMI
+
+## Étape 1 — Concept artistique maître
+
+Créer une image artistique principale de la créature.
+
+Cette image doit présenter :
+
+- La créature entière.
+- Une silhouette parfaitement lisible.
+- Une anatomie crédible.
+- Des matériaux extrêmement détaillés.
+- Une identité visuelle unique.
+- Une présence impressionnante.
+- Une cohérence avec son biome.
+- Un niveau graphique maximal.
+
+Cette image devient la référence artistique maître après validation de l'utilisateur.
+
+Ne pas créer toutes les autres vues tant que le design principal n'est pas validé.
+
+## Étape 2 — Verrouillage anatomique
+
+Établir une fiche anatomique précise à partir de l'image maître.
+
+| Élément à verrouiller | Exigence |
+|---|---|
+| Taille | Valeur définie et constante |
+| Morphologie | Identique |
+| Proportions | Identiques |
+| Visage | Structure identique |
+| Yeux | Nombre, forme et couleur identiques |
+| Bras | Nombre et proportions identiques |
+| Jambes | Nombre et proportions identiques |
+| Doigts | Nombre exact et constant |
+| Orteils | Nombre exact et constant |
+| Griffes | Forme et emplacement identiques |
+| Cornes | Nombre, forme et emplacement identiques |
+| Branches | Structure et emplacement identiques |
+| Racines | Organisation identique |
+| Champignons | Nombre et emplacement définis |
+| Feuillage | Répartition cohérente |
+| Mousses | Emplacements principaux constants |
+| Cicatrices | Identiques |
+| Sève lumineuse | Couleur et emplacement identiques |
+| Matériaux | Identiques |
+| Accessoires | Strictement ceux validés |
+| Asymétries | Conservées du bon côté |
+
+Les parties non visibles sur l'image maître doivent être identifiées comme des zones à définir, et non présentées comme des éléments déjà validés.
+
+Une fois l'anatomie verrouillée, aucune caractéristique ne doit être modifiée sans autorisation. Des variantes A, B, C peuvent être proposées avant validation, mais chacune possède son propre design maître et ses propres vues. Ne jamais mélanger les variantes dans une même fiche.
+
+## Étape 3 — Modèle 3D maître
+
+Lorsque l'objectif exige une cohérence géométrique parfaite, créer un véritable modèle 3D maître dans Blender, si les outils disponibles permettent cette opération.
+
+Ce modèle doit constituer l'unique source des vues techniques définitives.
+
+Il doit conserver :
+
+- La même géométrie.
+- La même anatomie.
+- Les mêmes proportions.
+- Les mêmes matériaux.
+- Les mêmes textures.
+- Les mêmes détails.
+- Les mêmes asymétries.
+
+Les différentes vues doivent idéalement être obtenues en faisant pivoter la caméra autour de ce modèle, sans modifier le personnage.
+
+Si aucun modèle 3D réel ne peut être créé, signaler explicitement cette limitation.
+
+Les images générées indépendamment sont alors considérées comme des références conceptuelles complémentaires, et non comme des projections géométriques certifiées.
+
+---
+
+# 06 — LES NEUF IMAGES OBLIGATOIRES PAR ENNEMI
+
+Chaque ennemi doit disposer d'au minimum neuf fichiers visuels distincts.
+
+| N° | Image | Contenu |
+|---|---|---|
+| 01 | Concept artistique | Créature entière dans son environnement |
+| 02 | Face | Vue orthographique, pose neutre |
+| 03 | Dos | Vue orthographique arrière |
+| 04 | Profil gauche | Vue latérale à 90° |
+| 05 | Profil droit | Vue latérale à 90° |
+| 06 | Trois quarts | Vue permettant de comprendre les volumes |
+| 07 | Visage | Tête, yeux, bouche, branches et détails |
+| 08 | Extrémités | Mains, doigts, pieds, orteils et griffes |
+| 09 | Matériaux | Écorces, racines, mousses et autres surfaces |
+
+## Règles des vues techniques
+
+- Fond gris neutre uniforme.
+- Éclairage doux et équilibré.
+- Aucune ombre masquant les détails importants.
+- Aucun effet cinématographique excessif.
+- Aucun décor inutile.
+- Aucun flou.
+- Même échelle pour les vues du corps entier.
+- Même pose neutre pour toutes les vues orthographiques.
+- Même hauteur de caméra.
+- Personnage entièrement visible.
+- Aucun membre coupé.
+- Aucune modification anatomique.
+- Résolution minimale équivalente à la 4K, selon le format.
+
+Les vues de profil gauche et droit ne doivent pas être obtenues par simple retournement horizontal si la créature possède des asymétries.
+
+Ne pas regrouper les neuf images dans une seule planche de faible résolution en remplacement des fichiers individuels. En complément des neuf fichiers distincts, produire la fiche de présentation normalisée définie au chapitre 16. Les vues et les détails de la fiche doivent reprendre les fichiers maîtres, sans les régénérer.
+
+Des gros plans complémentaires peuvent être ajoutés si nécessaire pour rendre les détails parfaitement compréhensibles.
+
+---
+
+# 07 — EXIGENCES PARTICULIÈRES POUR LES CRÉATURES VÉGÉTALES
+
+Les ennemis constitués de bois, d'écorces et de racines doivent posséder des matériaux particulièrement réalistes.
+
+## Écorce
+
+- Fibres de bois visibles.
+- Fissures naturelles.
+- Variations de rugosité.
+- Relief crédible.
+- Variations chromatiques naturelles.
+- Aspect ancien et organique.
+- Aucune apparence plastique.
+
+## Racines
+
+- Structure cohérente.
+- Courbures naturelles.
+- Connexions anatomiques crédibles.
+- Organisation compatible avec les mouvements du personnage.
+- Emplacement constant entre les vues.
+
+## Végétation
+
+- Feuilles détaillées.
+- Nervures visibles.
+- Mousses naturelles.
+- Champignons réalistes.
+- Variations organiques de couleurs.
+- Répartition cohérente entre les vues.
+
+## Éléments lumineux
+
+- Intensité maîtrisée.
+- Couleur constante.
+- Émission lumineuse crédible.
+- Emplacement anatomique identique.
+- Aucun effet magique supplémentaire non demandé.
+
+---
+
+# 08 — EXEMPLE DE VERROUILLAGE : L'ORACLE DES LIANES
+
+Les caractéristiques suivantes constituent les exigences anatomiques de cette créature :
+
+| Caractéristique | Exigence |
+|---|---|
+| Nombre de bras | 2 |
+| Nombre de jambes | 2 |
+| Nombre de mains | 2 |
+| Doigts par main | Exactement 5, pouce compris |
+| Total des doigts | 10 |
+| Nombre de pieds | 2 |
+| Orteils par pied | Exactement 4 |
+| Total des orteils | 8 |
+| Nombre d'yeux | 2 |
+| Couleur des yeux | Ambre lumineux |
+| Sève | Verte lumineuse |
+| Morphologie | Élancée |
+| Matériau principal | Écorce ancienne photoréaliste |
+| Végétation | Lianes, feuilles et mousses |
+| Accessoires supplémentaires | Aucun |
+
+La forme des branches, la disposition des champignons, les asymétries et l'emplacement des lianes doivent être déterminés à partir du concept maître validé.
+
+Une image comportant cinq orteils au lieu de quatre doit être refusée.
+
+Une image comportant une anatomie différente doit être refusée.
+
+Une image présentant un changement non autorisé du visage doit être refusée.
+
+Ces règles s'appliquent également aux futurs ennemis, selon leur propre fiche anatomique.
+
+---
+
+# 09 — COMPATIBILITÉ BLENDER ET UNREAL ENGINE 5
+
+Les références doivent faciliter la future production des éléments suivants :
+
+- Sculpture haute définition.
+- Modélisation 3D.
+- Retopologie.
+- Dépliage UV.
+- Matériaux PBR.
+- Textures haute définition.
+- Squelette.
+- Rigging.
+- Skinning.
+- Animations.
+- Collisions.
+- Niveaux de détail.
+- Optimisation des performances.
+- Export vers Unreal Engine 5.
+
+## Matériaux PBR à prévoir
+
+| Texture | Utilité |
+|---|---|
+| Base Color | Couleurs des matériaux |
+| Normal Map | Microreliefs |
+| Roughness | Rugosité |
+| Ambient Occlusion | Occlusion locale |
+| Height | Informations de relief |
+| Emissive | Parties lumineuses |
+| Metallic | Propriétés métalliques si nécessaires |
+| Opacity | Transparence du feuillage si nécessaire |
+
+Ne jamais présenter une image représentant une carte UV, une Normal Map ou un maillage fictif comme une véritable ressource technique utilisable.
+
+Ne jamais inventer un nombre de polygones, une topologie, un squelette ou des résultats de tests de performance.
+
+Ces éléments doivent réellement être produits et contrôlés dans les logiciels appropriés.
+
+---
+
+# 10 — PROCÉDURE POUR LES ENVIRONNEMENTS
+
+Ces exigences s'appliquent également aux forêts, montagnes, vallées, bâtiments et autres environnements d'ÉCHOS.
+
+## Qualité visuelle sur toute la profondeur
+
+- Premier plan extrêmement détaillé.
+- Plan intermédiaire riche et précis.
+- Arrière-plan suffisamment détaillé et lisible.
+- Couleurs naturelles sur tous les plans.
+- Brume maîtrisée.
+- Profondeur atmosphérique réaliste.
+- Aucun arrière-plan artificiellement simplifié.
+- Aucun effet de peinture approximative.
+- Textures crédibles même à moyenne distance.
+
+## Éclairage
+
+- Rayons lumineux provenant d'une source identifiable.
+- Interaction cohérente de la lumière avec le décor.
+- Surfaces éclairées à l'endroit où les rayons les atteignent.
+- Ombres cohérentes avec la source lumineuse.
+- Contrastes naturels.
+- Aucune lumière artificielle non demandée.
+
+## Jouabilité
+
+Les environnements doivent être pensés comme de véritables espaces de jeu.
+
+- Déplacements possibles hors des chemins principaux.
+- Espacement crédible entre les arbres.
+- Obstacles naturels cohérents.
+- Terrains compatibles avec les déplacements du joueur.
+- Espaces adaptés aux combats.
+- Liberté d'exploration.
+- Échelle cohérente avec le personnage.
+- Visibilité adaptée au gameplay.
+
+Lorsqu'une nouvelle vue d'une zone existante est demandée, conserver son identité, ses matériaux, son éclairage et sa géographie autant que possible.
+
+Une nouvelle image conceptuelle ne constitue pas une preuve que la géométrie du monde est identique.
+
+---
+
+# 11 — CONTRÔLE QUALITÉ OBLIGATOIRE
+
+Avant chaque livraison, effectuer une vérification visuelle et technique.
+
+## Contrôle anatomique
+
+- [ ] Nombre de doigts correct.
+- [ ] Nombre d'orteils correct.
+- [ ] Nombre de membres correct.
+- [ ] Visage cohérent.
+- [ ] Proportions cohérentes.
+- [ ] Branches cohérentes.
+- [ ] Racines cohérentes.
+- [ ] Champignons cohérents.
+- [ ] Végétation cohérente.
+- [ ] Asymétries respectées.
+- [ ] Aucun accessoire non autorisé.
+
+## Contrôle graphique
+
+- [ ] Qualité artistique conforme aux références.
+- [ ] Textures réalistes.
+- [ ] Matériaux crédibles.
+- [ ] Éclairage naturel.
+- [ ] Ombres cohérentes.
+- [ ] Couleurs respectées.
+- [ ] Netteté suffisante.
+- [ ] Aucun artefact visible.
+- [ ] Aucun détail artificiel excessif.
+- [ ] Qualité homogène entre les images.
+
+## Contrôle technique
+
+- [ ] Dimensions réelles des fichiers vérifiées.
+- [ ] Résolution minimale respectée.
+- [ ] Format PNG vérifié.
+- [ ] Aucun étirement de l'image.
+- [ ] Cadrage complet.
+- [ ] Angles de vue corrects.
+- [ ] Images séparées.
+- [ ] Nommage correct.
+- [ ] Fichiers accessibles.
+- [ ] Limites techniques déclarées.
+
+Une case ne doit être cochée que si le contrôle correspondant a réellement été effectué.
+
+Si un élément ne peut pas être vérifié, indiquer « Non vérifiable ».
+
+---
+
+# 12 — CONDITIONS DE REFUS D'UNE IMAGE
+
+Une image ne doit pas être livrée comme définitive si elle contient :
+
+- Un changement anatomique.
+- Un mauvais nombre de doigts.
+- Un mauvais nombre d'orteils.
+- Des proportions différentes.
+- Une modification non autorisée du design.
+- Des textures de mauvaise qualité.
+- Une résolution insuffisante.
+- Des éléments artificiels visibles.
+- Des accessoires non demandés.
+- Une incohérence importante avec les autres vues.
+
+Si une correction est techniquement impossible, présenter clairement la limitation plutôt que prétendre que l'image est correcte.
+
+Une image refusée peut être conservée comme brouillon, mais ne doit pas être confondue avec une référence validée.
+
+---
+
+# 13 — ORGANISATION DES FICHIERS
+
+Chaque ennemi doit disposer de son propre dossier.
+
+Exemple :
+
+```text
+ECHOS/
+└── Foret_des_Titans/
+    └── Oracle_des_Lianes/
+        ├── 01_Concept_Artistique_4K.png
+        ├── 02_Face_4K.png
+        ├── 03_Dos_4K.png
+        ├── 04_Profil_Gauche_4K.png
+        ├── 05_Profil_Droit_4K.png
+        ├── 06_Trois_Quarts_4K.png
+        ├── 07_Visage_4K.png
+        ├── 08_Mains_Pieds_4K.png
+        ├── 09_Materiaux_4K.png
+        ├── 10_Fiche_Presentation_4K.png
+        ├── 11_Cycles_Deplacement_4K.png
+        ├── 12_Poses_Combat_4K.png
+        ├── 13_Fiche_Complementaire_4K.png
+        ├── Fiche_Anatomique.txt
+        └── Controle_Qualite.txt
+```
+
+Ne pas utiliser la mention 4K dans le nom d'un fichier si sa résolution n'a pas été vérifiée.
+
+---
+
+# 14 — RAPPORT DE LIVRAISON
+
+Chaque livraison doit être accompagnée d'un rapport synthétique indiquant :
+
+- Nom de la créature.
+- Version du design.
+- Nombre d'images produites.
+- Résolution native.
+- Résolution finale.
+- Méthode d'agrandissement éventuelle.
+- Contrôles anatomiques réellement effectués.
+- Contrôles graphiques réellement effectués.
+- Incohérences éventuelles.
+- Limitations techniques.
+- Statut de validation.
+
+Statuts autorisés :
+
+- BROUILLON.
+- À CORRIGER.
+- RÉFÉRENCE CONCEPTUELLE.
+- EN ATTENTE DE VALIDATION.
+- RÉFÉRENCE TECHNIQUE VÉRIFIÉE.
+- VALIDÉ PAR L'UTILISATEUR.
+
+L'intelligence artificielle ne peut pas déclarer une création validée par l'utilisateur sans son accord.
+
+---
+
+# 15 — ENGAGEMENT FINAL DE PRODUCTION
+
+Ce protocole doit être considéré comme une instruction permanente de travail lorsqu'il est fourni dans une conversation, jusqu'à modification explicite par l'utilisateur. Dans une autre conversation ou un autre outil, joindre à nouveau le document et le gabarit si le contexte n'est pas disponible.
+
+L'utilisateur ne doit pas avoir à répéter ses exigences.
+
+Avant de commencer une nouvelle création, vérifier sa conformité avec ce protocole.
+
+Avant de livrer une création, effectuer les contrôles nécessaires.
+
+Ne jamais privilégier la rapidité au détriment de la qualité.
+
+Ne jamais prétendre avoir effectué une opération qui n'a pas réellement été réalisée.
+
+Ne jamais masquer les incohérences.
+
+Ne jamais confondre une belle illustration avec une ressource technique exploitable.
+
+La qualité professionnelle, la précision, le réalisme, la fidélité artistique et la cohérence sont prioritaires.
+
+**OBJECTIF FINAL : CRÉER UN JEU VIDÉO EXCEPTIONNEL, ET NON UNE SIMPLE COLLECTION D'IMAGES.**
+
+**Projet ÉCHOS — Standard officiel de production graphique.**
+
+---
+
+# 16 — TEMPLATE OFFICIEL DE PRÉSENTATION DES ENNEMIS
+
+**Règle obligatoire :** la planche de l’Oracle des Lianes envoyée deux fois par l’utilisateur est le gabarit visuel officiel. Le fichier `ECHOS_Gabarit_Officiel_Ennemis.png` est la référence de mise en page. La version 1.1 ajoute cette exigence sans supprimer les neuf images individuelles de la version 1.0.
+
+La structure, l’ordre, les proportions des blocs, la hiérarchie visuelle, les fonds et le style typographique doivent rester identiques d’une fiche à l’autre, y compris entre variantes A, B et C. Le contenu change en fonction de l’ennemi ; la présentation ne change pas. Le nom de l’ennemi doit être clairement visible. Seul l’utilisateur peut autoriser une autre mise en page.
+
+## 16.1 — Fiche principale : disposition fixe
+
+Format paysage 3:2, fond graphite, séparateurs fins, titres clairs en capitales, identité ÉCHOS / Forêt des Titans et nom de la créature. Texte en français. Reproduire la disposition du gabarit joint ; les valeurs ci-dessous sont des repères approximatifs de placement, et non des dimensions de modèle 3D.
+
+| Zone | Position fixe | Contenu obligatoire |
+|---|---|---|
+| 01 | En haut à gauche, environ 41 % de la largeur et 55 % de la hauteur | Grande illustration maître en pied, nom, biome, type, rôle et description courte. |
+| 02–06 | En haut à droite, cinq colonnes égales | Face, dos, profil gauche, profil droit, trois-quarts avant, dans cet ordre. |
+| 07 | Sous les cinq vues, à droite de l’image maître | Visage complet, détail des yeux, profil du visage, arrière de la tête et branches. |
+| 08 | Bande suivante, partie gauche (~57 % de la largeur) | Gros plans des mains, paumes, doigts, pieds, orteils et griffes. |
+| 09 | Même bande, partie droite (~43 % de la largeur) | Écorces, racines, mousse, feuilles, champignons, sève et autres matières pertinentes. |
+| A–I | Bande inférieure sur toute la largeur | Neuf poses lisibles et légendées : repos, marche, course, rotation, attaque 1, attaque 2, réception, dégât, mort. |
+
+Ne déplacer ni redimensionner arbitrairement ces blocs. Les profils gauche et droit désignent les côtés anatomiques de la créature. Les capacités, tailles et matériaux non validés sont indiqués comme propositions, jamais comme faits verrouillés. La taille et l’anatomie figurant sur le gabarit ne sont pas automatiquement applicables aux autres ennemis.
+
+## 16.2 — Fiche complémentaire : structure constante
+
+Les autres blocs obligatoires du protocole sont livrés dans une fiche complémentaire standardisée afin de ne pas modifier la structure principale choisie. Conserver les mêmes positions et l’ordre suivant pour tous les ennemis.
+
+| Position | Bloc | Contenu |
+|---|---|---|
+| Haut gauche | Échelle et proportions | Taille définie et comparaison avec le joueur, à échelle cohérente. |
+| Haut centre | Expressions / états | Neutre, alerte, hostile, blessé si pertinent. |
+| Haut droite | Fiche anatomique | Morphologie, taille, membres, doigts, orteils, yeux, matériaux, végétation, accessoires, particularités et asymétries. |
+| Milieu gauche | Capacités | Représentation des pouvoirs propres à cet ennemi, uniquement validés ou explicitement proposés. |
+| Milieu droite | Palette et matériaux PBR | Couleurs et références visuelles de matières ; pas de fausses cartes techniques. |
+| Bas | Vues et détails complémentaires | Trois-quarts arrière, éléments masqués, détails nécessaires à Blender. |
+
+## 16.3 — Déplacements et combat : références séparées
+
+La bande A–I de la fiche principale est un résumé visuel. En complément, fournir deux fichiers détaillés et lisibles en haute définition, avec une pose par phase, sur fond neutre et à échelle constante.
+
+- **Cycle de déplacement :** repos, démarrage, marche (appui initial, transfert de poids, passage, appui opposé, poussée, boucle), course, rotation gauche/droite, arrêt et retour au repos. Prévoir les phases nécessaires pour un cycle de marche et de course complet, et préciser si les poses sont conceptuelles.
+- **Combat :** alerte, préparation, anticipation, exécution, impact, récupération, attaque secondaire, réaction aux dégâts, recul ou déséquilibre, chute et mort. Adapter les mouvements aux capacités validées de l’ennemi.
+- **Contrôle :** même modèle, mêmes proportions, mêmes doigts et orteils, mêmes branches, mêmes accessoires autorisés. Les déformations doivent rester compatibles avec l’anatomie. Les poses illustrées ne sont pas des animations Blender ou Unreal Engine réellement exécutées.
+
+## 16.4 — Variantes et méthode de composition
+
+Il est autorisé de proposer plusieurs designs du même ennemi avant validation, notamment trois variantes si l’utilisateur le demande. Chaque variante est nommée et isolée. Les trois ennemis originaux validés (Guerrier racinaire, Traqueur sylvestre et Colosse de sève) restent les références artistiques minimales à viser ; l’Oracle des Lianes possède sa propre fiche anatomique.
+
+Pour assurer une mise en page stable, assembler les images dans un gabarit fixe avec un logiciel de composition plutôt que demander au générateur de réinventer la planche entière. Réutiliser les mêmes fichiers de référence pour les vues, les détails et les poses. Un recadrage peut servir de gros plan s’il conserve suffisamment de détail ; il ne remplace pas une référence haute définition si celle-ci est nécessaire.
+
+## 16.5 — Contrôle qualité supplémentaire
+
+- [ ] Nom de l’ennemi et version correctement indiqués.
+- [ ] Structure principale identique au gabarit officiel.
+- [ ] Tous les blocs obligatoires présents, y compris sur la fiche complémentaire.
+- [ ] Les neuf références individuelles sont présentes et distinctes.
+- [ ] Cycle de déplacement et phases de combat détaillés, dans des fichiers séparés.
+- [ ] Aucune confusion entre les variantes.
+- [ ] Aucun changement anatomique non autorisé.
+- [ ] Résolution de chaque fichier vérifiée, sans déformation.
+- [ ] Toutes les limites signalées et toutes les données non validées identifiées.
+
+**Condition de livraison :** une belle planche n’est pas une preuve de cohérence géométrique. Si le modèle 3D maître n’existe pas, indiquer « RÉFÉRENCE CONCEPTUELLE ». Si une vue est incohérente, indiquer « À CORRIGER » et ne pas la présenter comme définitive. Ne pas inventer des résultats de contrôles.
+
+---
+
+# 17 — CONSIGNE D’EXÉCUTION POUR L’IA
+
+À chaque demande, identifier le biome, l’ennemi et la référence maître. Traiter les ennemis un par un, sauf instruction contraire. Si des variantes sont demandées, les présenter dans le même gabarit et les séparer clairement. Une fois le concept validé, verrouiller son anatomie avant de produire ses vues techniques.
+
+Livrer, pour chaque ennemi, les neuf fichiers individuels, la fiche principale au gabarit officiel, la fiche complémentaire, les cycles de déplacement et les poses de combat, la fiche anatomique et le rapport de contrôle. Conserver les images originales et ne jamais réduire les exigences de qualité pour compléter artificiellement le dossier.
+
+Si une opération ne peut pas être effectuée avec les outils disponibles, livrer uniquement ce qui a réellement été produit et contrôlé, préciser le reste à réaliser et ne pas annoncer un résultat futur comme acquis. L’utilisateur garde le dernier mot sur la validation et sur tout changement du protocole.
